@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T06:30:24.334Z",
+  "generated_at": "2026-12-09T06:37:03.566Z",
   "ocis": [
     {
       "tag_name": "v8.2.4",
@@ -11,13 +11,13 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 39
+          "download_count": 41
         },
         {
           "name": "ocis-8.2.4-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-darwin-amd64",
           "size": 144341616,
-          "download_count": 47
+          "download_count": 52
         },
         {
           "name": "ocis-8.2.4-darwin-amd64.sha256",
@@ -29,19 +29,19 @@
           "name": "ocis-8.2.4-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-darwin-arm64",
           "size": 137752786,
-          "download_count": 30
+          "download_count": 37
         },
         {
           "name": "ocis-8.2.4-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-8.2.4-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-386",
           "size": 135569570,
-          "download_count": 25
+          "download_count": 27
         },
         {
           "name": "ocis-8.2.4-linux-386.sha256",
@@ -53,19 +53,19 @@
           "name": "ocis-8.2.4-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-amd64",
           "size": 145328768,
-          "download_count": 316
+          "download_count": 342
         },
         {
           "name": "ocis-8.2.4-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-amd64.sha256",
           "size": 89,
-          "download_count": 73
+          "download_count": 83
         },
         {
           "name": "ocis-8.2.4-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm",
           "size": 135004322,
-          "download_count": 13
+          "download_count": 16
         },
         {
           "name": "ocis-8.2.4-linux-arm.sha256",
@@ -77,7 +77,7 @@
           "name": "ocis-8.2.4-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm64",
           "size": 149356846,
-          "download_count": 44
+          "download_count": 47
         },
         {
           "name": "ocis-8.2.4-linux-arm64.sha256",
@@ -145,13 +145,13 @@
           "name": "ocis-8.0.11-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.11/ocis-8.0.11-linux-amd64",
           "size": 149630208,
-          "download_count": 41
+          "download_count": 44
         },
         {
           "name": "ocis-8.0.11-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.11/ocis-8.0.11-linux-amd64.sha256",
           "size": 90,
-          "download_count": 12
+          "download_count": 13
         },
         {
           "name": "ocis-8.0.11-linux-arm",
@@ -201,7 +201,7 @@
           "name": "ocis-8.2.3-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.3/ocis-8.2.3-darwin-amd64",
           "size": 149399104,
-          "download_count": 84
+          "download_count": 85
         },
         {
           "name": "ocis-8.2.3-darwin-amd64.sha256",
@@ -213,7 +213,7 @@
           "name": "ocis-8.2.3-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.3/ocis-8.2.3-darwin-arm64",
           "size": 142866306,
-          "download_count": 60
+          "download_count": 61
         },
         {
           "name": "ocis-8.2.3-darwin-arm64.sha256",
@@ -385,7 +385,7 @@
           "name": "ocis-8.2.2-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.2/ocis-8.2.2-darwin-amd64",
           "size": 149275088,
-          "download_count": 200
+          "download_count": 209
         },
         {
           "name": "ocis-8.2.2-darwin-amd64.sha256",
@@ -415,19 +415,19 @@
           "name": "ocis-8.2.2-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.2/ocis-8.2.2-linux-386.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 15
         },
         {
           "name": "ocis-8.2.2-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.2/ocis-8.2.2-linux-amd64",
           "size": 150191464,
-          "download_count": 1309
+          "download_count": 1323
         },
         {
           "name": "ocis-8.2.2-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.2/ocis-8.2.2-linux-amd64.sha256",
           "size": 89,
-          "download_count": 126
+          "download_count": 127
         },
         {
           "name": "ocis-8.2.2-linux-arm",
@@ -563,7 +563,7 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.9/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 7
+          "download_count": 8
         },
         {
           "name": "ocis-8.0.9-darwin-amd64",
@@ -697,7 +697,7 @@
           "name": "ocis-8.0.8-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.8/ocis-8.0.8-linux-amd64",
           "size": 143768208,
-          "download_count": 386
+          "download_count": 387
         },
         {
           "name": "ocis-8.0.8-linux-amd64.sha256",
@@ -747,25 +747,25 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 97
+          "download_count": 98
         },
         {
           "name": "ocis-8.2.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.0/ocis-8.2.0-darwin-amd64",
           "size": 140858752,
-          "download_count": 276
+          "download_count": 277
         },
         {
           "name": "ocis-8.2.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.0/ocis-8.2.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 22
+          "download_count": 23
         },
         {
           "name": "ocis-8.2.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.0/ocis-8.2.0-darwin-arm64",
           "size": 135077058,
-          "download_count": 231
+          "download_count": 232
         },
         {
           "name": "ocis-8.2.0-darwin-arm64.sha256",
@@ -783,7 +783,7 @@
           "name": "ocis-8.2.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.0/ocis-8.2.0-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 16
         },
         {
           "name": "ocis-8.2.0-linux-amd64",
@@ -813,7 +813,7 @@
           "name": "ocis-8.2.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.0/ocis-8.2.0-linux-arm64",
           "size": 146080097,
-          "download_count": 298
+          "download_count": 299
         },
         {
           "name": "ocis-8.2.0-linux-arm64.sha256",
@@ -869,7 +869,7 @@
           "name": "ocis-8.0.7-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.7/ocis-8.0.7-linux-386",
           "size": 129310904,
-          "download_count": 17
+          "download_count": 18
         },
         {
           "name": "ocis-8.0.7-linux-386.sha256",
@@ -887,7 +887,7 @@
           "name": "ocis-8.0.7-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.7/ocis-8.0.7-linux-amd64.sha256",
           "size": 89,
-          "download_count": 26
+          "download_count": 27
         },
         {
           "name": "ocis-8.0.7-linux-arm",
@@ -1065,7 +1065,7 @@
           "name": "ocis-8.1.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.1.0/ocis-8.1.0-linux-amd64",
           "size": 139492208,
-          "download_count": 678
+          "download_count": 679
         },
         {
           "name": "ocis-8.1.0-linux-amd64.sha256",
@@ -1513,19 +1513,19 @@
           "name": "ocis-8.0.1-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.1/ocis-8.0.1-linux-386",
           "size": 128377016,
-          "download_count": 31
+          "download_count": 32
         },
         {
           "name": "ocis-8.0.1-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.1/ocis-8.0.1-linux-386.sha256",
           "size": 87,
-          "download_count": 21
+          "download_count": 22
         },
         {
           "name": "ocis-8.0.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.1/ocis-8.0.1-linux-amd64",
           "size": 149978240,
-          "download_count": 692
+          "download_count": 693
         },
         {
           "name": "ocis-8.0.1-linux-amd64.sha256",
@@ -1709,13 +1709,13 @@
           "name": "ocis-7.3.2-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.3.2/ocis-7.3.2-linux-amd64",
           "size": 130067976,
-          "download_count": 201
+          "download_count": 203
         },
         {
           "name": "ocis-7.3.2-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.3.2/ocis-7.3.2-linux-amd64.sha256",
           "size": 89,
-          "download_count": 45
+          "download_count": 46
         },
         {
           "name": "ocis-7.3.2-linux-arm",
@@ -1985,7 +1985,7 @@
           "name": "ocis-7.1.4-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.4/ocis-7.1.4-linux-amd64",
           "size": 120079344,
-          "download_count": 138
+          "download_count": 139
         },
         {
           "name": "ocis-7.1.4-linux-amd64.sha256",
@@ -2077,7 +2077,7 @@
           "name": "ocis-7.2.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.2.0/ocis-7.2.0-linux-amd64",
           "size": 125175304,
-          "download_count": 567
+          "download_count": 568
         },
         {
           "name": "ocis-7.2.0-linux-amd64.sha256",
@@ -2285,7 +2285,7 @@
           "name": "ocis-7.1.2-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-arm64",
           "size": 121438529,
-          "download_count": 82
+          "download_count": 84
         },
         {
           "name": "ocis-7.1.2-linux-arm64.sha256",
@@ -2813,13 +2813,13 @@
           "name": "ocis-5.0.9-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-amd64",
           "size": 101482816,
-          "download_count": 1021
+          "download_count": 1023
         },
         {
           "name": "ocis-5.0.9-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-amd64.sha256",
           "size": 89,
-          "download_count": 17
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.9-linux-arm",
@@ -3231,7 +3231,7 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 55
+          "download_count": 56
         },
         {
           "name": "ocis-6.4.0-darwin-amd64",
@@ -4797,7 +4797,7 @@
           "name": "ownCloud-7.2.0.20063-arm64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-arm64.pkg",
           "size": 46581816,
-          "download_count": 293
+          "download_count": 338
         },
         {
           "name": "ownCloud-7.2.0.20063-arm64.pkg.tbz",
@@ -4821,13 +4821,13 @@
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage",
           "size": 76351992,
-          "download_count": 60
+          "download_count": 65
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage.sha256.txt",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage.sha256.txt",
           "size": 65,
-          "download_count": 19
+          "download_count": 20
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage.zsync",
@@ -4839,7 +4839,7 @@
           "name": "ownCloud-7.2.0.20063-x86_64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.pkg",
           "size": 50420327,
-          "download_count": 203
+          "download_count": 233
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.pkg.tbz",
@@ -4863,19 +4863,19 @@
           "name": "ownCloud-7.2.0.20063.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063.x64.GPO.msi",
           "size": 39063552,
-          "download_count": 37
+          "download_count": 38
         },
         {
           "name": "ownCloud-7.2.0.20063.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063.x64.msi",
           "size": 39469056,
-          "download_count": 147
+          "download_count": 154
         },
         {
           "name": "owncloud-client_7.2.0.20063_amd64.deb",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/owncloud-client_7.2.0.20063_amd64.deb",
           "size": 54890908,
-          "download_count": 34
+          "download_count": 43
         },
         {
           "name": "owncloud-client_7.2.0.20063_x86_64.rpm",
@@ -4901,19 +4901,19 @@
           "name": "ownCloud-7.1.1.19543-arm64.pkg.tbz",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-arm64.pkg.tbz",
           "size": 46641571,
-          "download_count": 159
+          "download_count": 177
         },
         {
           "name": "ownCloud-7.1.1.19543-arm64.pkg.tbz.eddsa.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-arm64.pkg.tbz.eddsa.sig",
           "size": 89,
-          "download_count": 154
+          "download_count": 172
         },
         {
           "name": "ownCloud-7.1.1.19543-arm64.pkg.tbz.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-arm64.pkg.tbz.sig",
           "size": 65,
-          "download_count": 152
+          "download_count": 170
         },
         {
           "name": "ownCloud-7.1.1.19543-x86_64.AppImage",
@@ -4961,13 +4961,13 @@
           "name": "ownCloud-7.1.1.19543.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543.x64.GPO.msi",
           "size": 39018496,
-          "download_count": 245
+          "download_count": 263
         },
         {
           "name": "ownCloud-7.1.1.19543.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543.x64.msi",
           "size": 39407616,
-          "download_count": 611
+          "download_count": 612
         },
         {
           "name": "owncloud-client_7.1.1.19543_amd64.deb",
@@ -5065,7 +5065,7 @@
           "name": "ownCloud-7.1.0.19041.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.0/ownCloud-7.1.0.19041.x64.msi",
           "size": 39407616,
-          "download_count": 239
+          "download_count": 240
         },
         {
           "name": "owncloud-client_7.1.0.19041_amd64.deb",
@@ -5091,7 +5091,7 @@
           "name": "ownCloud-6.0.3.18040-arm64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040-arm64.pkg",
           "size": 47122637,
-          "download_count": 439
+          "download_count": 447
         },
         {
           "name": "ownCloud-6.0.3.18040-arm64.pkg.tbz",
@@ -5115,7 +5115,7 @@
           "name": "ownCloud-6.0.3.18040-x86_64.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040-x86_64.AppImage",
           "size": 76892664,
-          "download_count": 243
+          "download_count": 244
         },
         {
           "name": "ownCloud-6.0.3.18040-x86_64.AppImage.sha256",
@@ -5133,7 +5133,7 @@
           "name": "ownCloud-6.0.3.18040-x86_64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040-x86_64.pkg",
           "size": 50979283,
-          "download_count": 172
+          "download_count": 173
         },
         {
           "name": "ownCloud-6.0.3.18040-x86_64.pkg.tbz",
@@ -5163,19 +5163,19 @@
           "name": "ownCloud-6.0.3.18040.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040.x64.msi",
           "size": 40128512,
-          "download_count": 1164
+          "download_count": 1176
         },
         {
           "name": "owncloud-client_6.0.3.18040_amd64.deb",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/owncloud-client_6.0.3.18040_amd64.deb",
           "size": 55295248,
-          "download_count": 212
+          "download_count": 213
         },
         {
           "name": "owncloud-client_6.0.3.18040_x86_64.rpm",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/owncloud-client_6.0.3.18040_x86_64.rpm",
           "size": 83820960,
-          "download_count": 90
+          "download_count": 91
         }
       ]
     },
@@ -5359,7 +5359,7 @@
           "name": "ownCloud-6.0.1.17343.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.1/ownCloud-6.0.1.17343.x64.msi",
           "size": 34779136,
-          "download_count": 30
+          "download_count": 31
         },
         {
           "name": "owncloud-client_6.0.1.17343_amd64.deb",
@@ -5457,7 +5457,7 @@
           "name": "ownCloud-6.0.0.17092.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.0/ownCloud-6.0.0.17092.x64.msi",
           "size": 34762752,
-          "download_count": 42
+          "download_count": 43
         },
         {
           "name": "owncloud-client_6.0.0.17092_amd64.deb",
@@ -5537,7 +5537,7 @@
           "name": "ownCloud-5.3.2.15463.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v5.3.2/ownCloud-5.3.2.15463.x64.msi",
           "size": 22040576,
-          "download_count": 146
+          "download_count": 149
         },
         {
           "name": "owncloud-client_5.3.2.15463_amd64.deb",
@@ -6419,7 +6419,7 @@
           "name": "ownCloud-3.1.0.9872-x86_64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v3.1.0/ownCloud-3.1.0.9872-x86_64.pkg",
           "size": 36109429,
-          "download_count": 5
+          "download_count": 6
         },
         {
           "name": "ownCloud-3.1.0.9872-x86_64.pkg.tbz",
@@ -6481,7 +6481,7 @@
           "name": "ownCloud-3.0.0.9215-x86_64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v3.0.0/ownCloud-3.0.0.9215-x86_64.pkg",
           "size": 36076261,
-          "download_count": 14
+          "download_count": 15
         },
         {
           "name": "ownCloud-3.0.0.9215-x86_64.pkg.tbz",
@@ -6567,7 +6567,7 @@
           "name": "ownCloud-2.11.1.8438.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8438.x64.msi",
           "size": 20922368,
-          "download_count": 32
+          "download_count": 33
         },
         {
           "name": "ownCloud-2.11.1.8438.x86.GPO.msi",
@@ -7149,7 +7149,7 @@
           "name": "owncloud_4.8.4-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.4/owncloud_4.8.4-original-release.apk",
           "size": 14447953,
-          "download_count": 1104
+          "download_count": 1120
         }
       ]
     },
@@ -7163,7 +7163,7 @@
           "name": "owncloud_4.8.3-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.3/owncloud_4.8.3-original-release.apk",
           "size": 14447613,
-          "download_count": 304
+          "download_count": 305
         }
       ]
     },
@@ -7177,7 +7177,7 @@
           "name": "owncloud_4.8.2-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.2/owncloud_4.8.2-original-release.apk",
           "size": 14447601,
-          "download_count": 278
+          "download_count": 279
         }
       ]
     },
@@ -7191,7 +7191,7 @@
           "name": "owncloud_4.8.1-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.1/owncloud_4.8.1-original-release.apk",
           "size": 14443109,
-          "download_count": 293
+          "download_count": 294
         }
       ]
     },
@@ -7205,7 +7205,7 @@
           "name": "owncloud_4.8.0-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.0/owncloud_4.8.0-original-release.apk",
           "size": 14900208,
-          "download_count": 242
+          "download_count": 243
         }
       ]
     },
@@ -7533,7 +7533,7 @@
           "name": "owncloud_3.0-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/oc-android-3.0/owncloud_3.0-original-release.apk",
           "size": 12339501,
-          "download_count": 90
+          "download_count": 91
         }
       ]
     },
@@ -7547,7 +7547,7 @@
           "name": "owncloud_2.21.2-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/oc-android-2.21.2/owncloud_2.21.2-original-release.apk",
           "size": 12152217,
-          "download_count": 335
+          "download_count": 336
         }
       ]
     },
@@ -8104,49 +8104,49 @@
           "name": "owncloud-complete-20261103.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103.tar.bz2",
           "size": 102479317,
-          "download_count": 636
+          "download_count": 642
         },
         {
           "name": "owncloud-complete-20261103.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103.zip",
           "size": 137340771,
-          "download_count": 295
+          "download_count": 299
         },
         {
           "name": "owncloud-complete-20261103-qa.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103-qa.tar.bz2",
           "size": 113412698,
-          "download_count": 795
+          "download_count": 799
         },
         {
           "name": "owncloud-complete-20261103-qa.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103-qa.zip",
           "size": 151989322,
-          "download_count": 146
+          "download_count": 150
         },
         {
           "name": "owncloud-11.1.0.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-11.1.0.tar.bz2",
           "size": 54607361,
-          "download_count": 543
+          "download_count": 553
         },
         {
           "name": "owncloud-11.1.0.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-11.1.0.zip",
           "size": 69070361,
-          "download_count": 415
+          "download_count": 425
         },
         {
           "name": "owncloud-11.1.0-qa.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-11.1.0-qa.tar.bz2",
           "size": 65450639,
-          "download_count": 326
+          "download_count": 330
         },
         {
           "name": "owncloud-11.1.0-qa.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-11.1.0-qa.zip",
           "size": 83718908,
-          "download_count": 169
+          "download_count": 173
         }
       ]
     },
@@ -8160,7 +8160,7 @@
           "name": "owncloud-complete-20260925.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.1/owncloud-complete-20260925.tar.bz2",
           "size": 101882767,
-          "download_count": 1073
+          "download_count": 1075
         },
         {
           "name": "owncloud-complete-20260925.zip",
@@ -8184,13 +8184,13 @@
           "name": "owncloud-11.0.1.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.1/owncloud-11.0.1.tar.bz2",
           "size": 54182875,
-          "download_count": 677
+          "download_count": 680
         },
         {
           "name": "owncloud-11.0.1.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.1/owncloud-11.0.1.zip",
           "size": 69028203,
-          "download_count": 450
+          "download_count": 456
         },
         {
           "name": "owncloud-11.0.1-qa.tar.bz2",
@@ -8222,7 +8222,7 @@
           "name": "owncloud-11.0.0.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.0/owncloud-11.0.0.zip",
           "size": 69972670,
-          "download_count": 786
+          "download_count": 787
         },
         {
           "name": "owncloud-11.0.0-qa.tar.bz2",
@@ -8234,13 +8234,13 @@
           "name": "owncloud-11.0.0-qa.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.0/owncloud-11.0.0-qa.zip",
           "size": 84566330,
-          "download_count": 124
+          "download_count": 125
         },
         {
           "name": "owncloud-complete-20260730.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.0/owncloud-complete-20260730.tar.bz2",
           "size": 136526364,
-          "download_count": 552
+          "download_count": 554
         },
         {
           "name": "owncloud-complete-20260730.zip",
@@ -8272,13 +8272,13 @@
           "name": "owncloud-complete-20261120.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120.tar.bz2",
           "size": 73745930,
-          "download_count": 156
+          "download_count": 163
         },
         {
           "name": "owncloud-complete-20261120.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120.zip",
           "size": 101947860,
-          "download_count": 63
+          "download_count": 65
         },
         {
           "name": "owncloud-complete-20261120-qa.tar.bz2",
@@ -8290,19 +8290,19 @@
           "name": "owncloud-complete-20261120-qa.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120-qa.zip",
           "size": 116482076,
-          "download_count": 6
+          "download_count": 7
         },
         {
           "name": "owncloud-10.16.8.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-10.16.8.tar.bz2",
           "size": 57806321,
-          "download_count": 158
+          "download_count": 173
         },
         {
           "name": "owncloud-10.16.8.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-10.16.8.zip",
           "size": 72347233,
-          "download_count": 26
+          "download_count": 30
         },
         {
           "name": "owncloud-10.16.8-qa.tar.bz2",
@@ -8328,7 +8328,7 @@
           "name": "owncloud-complete-20261103.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.7/owncloud-complete-20261103.tar.bz2",
           "size": 76695817,
-          "download_count": 335
+          "download_count": 336
         },
         {
           "name": "owncloud-complete-20261103.zip",
@@ -8352,7 +8352,7 @@
           "name": "owncloud-10.16.7.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.7/owncloud-10.16.7.tar.bz2",
           "size": 57831576,
-          "download_count": 117
+          "download_count": 119
         },
         {
           "name": "owncloud-10.16.7.zip",
@@ -8384,7 +8384,7 @@
           "name": "owncloud-complete-20261006.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.6/owncloud-complete-20261006.tar.bz2",
           "size": 76688706,
-          "download_count": 902
+          "download_count": 903
         },
         {
           "name": "owncloud-complete-20261006.zip",
@@ -8408,13 +8408,13 @@
           "name": "owncloud-10.16.6.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.6/owncloud-10.16.6.tar.bz2",
           "size": 57843056,
-          "download_count": 622
+          "download_count": 624
         },
         {
           "name": "owncloud-10.16.6.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.6/owncloud-10.16.6.zip",
           "size": 72800332,
-          "download_count": 259
+          "download_count": 265
         },
         {
           "name": "owncloud-10.16.6-qa.tar.bz2",
@@ -8666,7 +8666,7 @@
           "name": "owncloud-complete-20251023.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.0/owncloud-complete-20251023.zip",
           "size": 103417404,
-          "download_count": 9
+          "download_count": 10
         }
       ]
     },
@@ -8794,35 +8794,35 @@
           "name": "owncloud-complete-20240724.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.15.0/owncloud-complete-20240724.zip",
           "size": 103235828,
-          "download_count": 12
+          "download_count": 13
         }
       ]
     }
   ],
   "apps": {
     "photos_timeline": {
-      "1.2.0": 69
+      "1.2.0": 72
     },
     "twofactor_totp": {
-      "0.9.0": 399
+      "0.9.0": 401
     },
     "asyntai": {
-      "1.0.0": 96
+      "1.0.0": 97
     },
     "contacts": {
-      "1.5.5": 1252,
-      "1.6.0": 937
+      "1.5.5": 1257,
+      "1.6.0": 944
     },
     "calendar": {
       "2.0.0": 766,
       "2.0.1": 1004,
-      "2.0.2": 1128,
+      "2.0.2": 1143,
       "2.1.0": 503,
-      "2.1.1": 606,
-      "2.1.2": 658
+      "2.1.1": 607,
+      "2.1.2": 672
     },
     "market": {
-      "0.9.1": 8796
+      "0.9.1": 8811
     },
     "phonetrack": {
       "0.2.8": 28
@@ -8844,7 +8844,7 @@
     },
     "migrate_to_ocis": {
       "2.0.0": 134,
-      "2.0.1": 430
+      "2.0.1": 434
     },
     "passman": {
       "2.1.4": 35
@@ -8862,7 +8862,7 @@
       "1.1.3": 29
     },
     "wallpaper": {
-      "0.2.2": 665
+      "0.2.2": 668
     },
     "twofactor_privacyidea": {
       "2.2.0": 7,
@@ -8877,7 +8877,7 @@
       "2.7": 6,
       "3.1.1": 6,
       "3.2.0": 107,
-      "3.3.0": 39
+      "3.3.0": 41
     },
     "twofactor_backup_codes": {
       "0.0.4": 7,
@@ -8888,7 +8888,7 @@
       "0.9.3": 7,
       "0.9.5": 6,
       "0.9.6": 8,
-      "0.9.7": 1021
+      "0.9.7": 1025
     },
     "syncblue": {
       "1.2.1": 8,
@@ -8931,7 +8931,7 @@
     "qownnotesapi": {
       "17.7.0": 5,
       "19.1.0": 95,
-      "21.3.0": 76
+      "21.3.0": 77
     },
     "openotp_auth": {
       "1.2.3": 308
@@ -8945,24 +8945,24 @@
       "2.0.4": 7,
       "2.0.5": 7,
       "2.0.6": 6,
-      "2.0.7": 430
+      "2.0.7": 433
     },
     "nextbackup": {
       "21.1.0": 7,
       "21.1.1": 107
     },
     "metadata": {
-      "0.10.0": 578
+      "0.10.0": 585
     },
     "groupalert": {
       "1.0.6": 6,
       "1.0.7": 6,
-      "1.1.5": 139
+      "1.1.5": 140
     },
     "files_textviewer": {
       "1.0.1": 6,
       "1.0.2": 5,
-      "1.0.3": 477
+      "1.0.3": 478
     },
     "files_3dviewer": {
       "0.0.1": 166
@@ -8977,7 +8977,7 @@
       "1.2.3": 6,
       "1.2.4": 10,
       "1.3.6": 8,
-      "1.3.7": 571
+      "1.3.7": 573
     },
     "e2eeshare": {
       "1.0.0": 5,
@@ -8991,7 +8991,7 @@
       "1.12.0": 5,
       "1.12.1": 7,
       "1.12.3": 5,
-      "1.12.5": 5,
+      "1.12.5": 6,
       "1.12.6": 5,
       "1.2.10": 6,
       "1.2.11": 6,
@@ -9031,7 +9031,7 @@
     },
     "cms_pico": {
       "0.9.7": 6,
-      "0.9.8": 85
+      "0.9.8": 86
     },
     "checksum": {
       "0.3.5": 5,
@@ -9054,7 +9054,7 @@
       "0.18.8": 4,
       "0.18.9": 5,
       "0.19.0": 4,
-      "0.19.1": 145
+      "0.19.1": 146
     },
     "bplog": {
       "0.1.0": 7,
@@ -9066,13 +9066,13 @@
       "0.10.3": 7,
       "0.10.4": 6,
       "0.10.5": 7,
-      "0.10.6": 228
+      "0.10.6": 229
     },
     "afterlogic": {
       "1.1.2": 6,
       "1.2.1": 6,
       "1.2.2": 6,
-      "1.2.3": 176
+      "1.2.3": 179
     },
     "richdocuments": {
       "1.1.20": 7,
@@ -9108,7 +9108,7 @@
       "4.2.0": 11,
       "4.2.1": 9,
       "4.2.2": 10,
-      "4.2.3": 1185
+      "4.2.3": 1188
     },
     "onlyoffice": {
       "1.1.3": 9,
@@ -9118,7 +9118,7 @@
       "1.2.0": 7,
       "1.3.0": 8,
       "1.4.0": 8,
-      "10.0.0": 2404,
+      "10.0.0": 2424,
       "2.0.1": 7,
       "2.0.3": 7,
       "2.1.1": 7,
@@ -9138,7 +9138,7 @@
       "6.2.1": 7,
       "6.3.1": 8,
       "6.4.1": 8,
-      "6.4.3": 9,
+      "6.4.3": 10,
       "7.1.1": 7,
       "7.2.1": 6,
       "7.2.3": 7,
@@ -9234,7 +9234,7 @@
       "2.5.2": 21,
       "2.6.0": 518,
       "2.6.1": 1057,
-      "2.6.2": 424
+      "2.6.2": 438
     },
     "example-app": {
       "1.0.0": 4,
@@ -9265,13 +9265,13 @@
       "0.4.1": 30
     },
     "group-management": {
-      "0.1.0": 66
+      "0.1.0": 67
     },
     "file-comments": {
       "0.1.0": 44
     },
     "chat-with-file": {
-      "0.1.0": 23
+      "0.1.0": 27
     },
     "cast": {
       "0.0.1": 7,
@@ -9297,11 +9297,11 @@
       "0.1.0": 9,
       "0.2.0": 9,
       "0.3.0": 8,
-      "0.3.1": 71
+      "0.3.1": 72
     },
     "web-app-skeleton": {
-      "0.1.0": 2017,
-      "0.2.0": 2026
+      "0.1.0": 2056,
+      "0.2.0": 2065
     },
     "web-app-dicom-viewer": {
       "1.0.0": 24
@@ -9315,7 +9315,7 @@
       "0.4.2": 5,
       "0.4.3": 5,
       "0.5.0": 4,
-      "0.5.1": 93
+      "0.5.1": 94
     },
     "progress-bars": {
       "0.1.0": 5,
@@ -9332,7 +9332,7 @@
       "0.0.2": 4,
       "0.0.3": 4,
       "0.0.4": 4,
-      "0.1.0": 75
+      "0.1.0": 77
     },
     "mdpresentation-viewer": {
       "1.0.0": 9,
@@ -9376,7 +9376,7 @@
       "0.1.0": 21
     },
     "3dviewer": {
-      "0.1.0": 94
+      "0.1.0": 96
     },
     "example-extension": {
       "0.1.0": 4
@@ -9386,7 +9386,7 @@
     "android": {
       "url": "https://play.google.com/store/apps/details?id=com.owncloud.android&hl=en&gl=us",
       "rating": 4.5,
-      "ratingCount": 14698,
+      "ratingCount": 14700,
       "installs": "500,000+"
     },
     "ios": {

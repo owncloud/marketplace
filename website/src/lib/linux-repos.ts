@@ -83,6 +83,13 @@ export function keyCheckCommand(baseUrl: string, system: LinuxSystem): string {
     : `curl -fsSL ${baseUrl}/owncloud.asc | gpg --show-keys`;
 }
 
+/** Per package manager: what moveCommands does not cover. */
+export const MOVE_NOTES: Record<LinuxSystem, string> = {
+  apt: "This removes the old source list and the key file the old instructions installed.",
+  dnf: "If you added the old repository under another file name, remove that file from /etc/yum.repos.d.",
+  zypper: "This removes the repository the old instructions added under the alias owncloud-client.",
+};
+
 /** Remove what the instructions for the old download.owncloud.com repositories added. */
 export function moveCommands(system: LinuxSystem): string {
   if (system === "apt") {

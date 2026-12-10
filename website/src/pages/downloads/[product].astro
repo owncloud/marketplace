@@ -13,6 +13,7 @@ import {
   SYSTEMS,
   SYSTEM_LABELS,
   SIGNING_KEY_FINGERPRINT,
+  MOVE_NOTES,
   installCommands,
   pluginCommands,
   keyCheckCommand,
@@ -93,7 +94,7 @@ const pluginBlocks = repos
 const keyBlocks = repos
   ? SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: keyCheckCommand(repos.baseUrl, sys) }))
   : [];
-const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: moveCommands(sys) }));
+const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: moveCommands(sys), note: MOVE_NOTES[sys] }));
 ---
 <Base
   title={`${meta.name} releases: ownCloud`}
@@ -166,7 +167,7 @@ const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: mo
         <div class="repo-extra">
           <RepoInstall
             heading="Check the signing key"
-            intro={`The commands print the key's fingerprint. It must read ${SIGNING_KEY_FINGERPRINT}.`}
+            intro={`Every package and the repository indexes are signed with the ownCloud client signing key. Its fingerprint is ${SIGNING_KEY_FINGERPRINT}. Compare it with what you downloaded before you trust it.`}
             blocks={keyBlocks}
           />
         </div>
@@ -174,7 +175,7 @@ const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: mo
         <div class="repo-extra">
           <RepoInstall
             heading="Moving from download.owncloud.com"
-            intro="If you installed the client from the old repositories on download.owncloud.com, remove them first, then run the install commands above."
+            intro="The repositories on download.owncloud.com no longer get new releases. Remove the old one, then run the install commands above. Your settings and synced folders stay as they are."
             blocks={moveBlocks}
           />
         </div>

@@ -6,6 +6,7 @@ import {
   pluginCommands,
   keyCheckCommand,
   moveCommands,
+  MOVE_NOTES,
 } from "./linux-repos.ts";
 
 const BASE = "https://packages.owncloud.com/desktop";
@@ -81,5 +82,11 @@ describe("moveCommands", () => {
     expect(moveCommands("apt")).toContain("/etc/apt/trusted.gpg.d/owncloud-client.gpg");
     expect(moveCommands("zypper")).toBe("sudo zypper removerepo owncloud-client");
     expect(moveCommands("dnf")).toMatch(/^# /);
+  });
+});
+
+describe("MOVE_NOTES", () => {
+  it("tells dnf users to remove an old repo file under another name", () => {
+    expect(MOVE_NOTES.dnf).toContain("/etc/yum.repos.d");
   });
 });

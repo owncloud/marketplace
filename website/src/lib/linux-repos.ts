@@ -76,11 +76,14 @@ export function pluginCommands(system: LinuxSystem): string {
   ].join("\n");
 }
 
-/** Print the fingerprint of the signing key, to compare with SIGNING_KEY_FINGERPRINT. */
+/**
+ * Download the signing key and print its fingerprint without trusting it, to
+ * compare with SIGNING_KEY_FINGERPRINT before running installCommands. apt
+ * uses wget like installCommands: Debian and Ubuntu desktops ship it, not curl.
+ */
 export function keyCheckCommand(baseUrl: string, system: LinuxSystem): string {
-  return system === "apt"
-    ? `gpg --show-keys ${APT_KEY}`
-    : `curl -fsSL ${baseUrl}/owncloud.asc | gpg --show-keys`;
+  const fetch = system === "apt" ? "wget -qO-" : "curl -fsSL";
+  return `${fetch} ${baseUrl}/owncloud.asc | gpg --show-keys`;
 }
 
 /** Per package manager: what moveCommands does not cover. */

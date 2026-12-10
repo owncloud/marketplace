@@ -66,9 +66,10 @@ describe("pluginCommands", () => {
 });
 
 describe("keyCheckCommand", () => {
-  it("shows the installed apt key, or the published key for rpm systems", () => {
-    expect(keyCheckCommand(BASE, "apt")).toBe("gpg --show-keys /etc/apt/keyrings/owncloud.asc");
+  it("checks the published key before anything trusts it", () => {
+    expect(keyCheckCommand(BASE, "apt")).toBe(`wget -qO- ${BASE}/owncloud.asc | gpg --show-keys`);
     expect(keyCheckCommand(BASE, "dnf")).toBe(`curl -fsSL ${BASE}/owncloud.asc | gpg --show-keys`);
+    expect(keyCheckCommand(BASE, "zypper")).toBe(`curl -fsSL ${BASE}/owncloud.asc | gpg --show-keys`);
   });
 
   it("names the key the repositories are signed with", () => {

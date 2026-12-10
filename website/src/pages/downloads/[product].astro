@@ -145,6 +145,14 @@ const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: mo
           <ExternalLink href={repos.installPage}>packages.owncloud.com</ExternalLink>.
         </p>
 
+        <div class="repo-key">
+          <RepoInstall
+            heading="Check the signing key"
+            intro={`Every package and the repository indexes are signed with the ownCloud client signing key. Its fingerprint is ${SIGNING_KEY_FINGERPRINT}. Before you add the repository, check that the key you download matches it.`}
+            blocks={keyBlocks}
+          />
+        </div>
+
         {repoSuites.map((s, i) =>
           i === 0 ? (
             <RepoInstall heading={s.label} blocks={s.blocks} note={s.note} />
@@ -164,13 +172,6 @@ const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: mo
           />
         </div>
 
-        <div class="repo-extra">
-          <RepoInstall
-            heading="Check the signing key"
-            intro={`Every package and the repository indexes are signed with the ownCloud client signing key. Its fingerprint is ${SIGNING_KEY_FINGERPRINT}. Compare it with what you downloaded before you trust it.`}
-            blocks={keyBlocks}
-          />
-        </div>
 
         <div class="repo-extra">
           <RepoInstall
@@ -391,6 +392,9 @@ const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: mo
     line-height: 1.6;
     max-width: 70ch;
     margin: 0 0 20px;
+  }
+  .repo-key {
+    margin-bottom: 26px;
   }
   .repo-extra {
     margin-top: 26px;

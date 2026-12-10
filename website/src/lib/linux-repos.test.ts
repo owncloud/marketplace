@@ -80,7 +80,8 @@ describe("moveCommands", () => {
   it("removes what the old download.owncloud.com instructions added", () => {
     expect(moveCommands("apt")).toContain("/etc/apt/sources.list.d/owncloud-client.list");
     expect(moveCommands("apt")).toContain("/etc/apt/trusted.gpg.d/owncloud-client.gpg");
-    expect(moveCommands("zypper")).toBe("sudo zypper removerepo owncloud-client");
+    // The old .repo files' section is [owncloud], which zypper takes as the alias.
+    expect(moveCommands("zypper")).toBe("sudo zypper removerepo owncloud");
     expect(moveCommands("dnf")).toMatch(/^# /);
   });
 });

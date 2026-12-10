@@ -87,7 +87,7 @@ export function keyCheckCommand(baseUrl: string, system: LinuxSystem): string {
 export const MOVE_NOTES: Record<LinuxSystem, string> = {
   apt: "This removes the old source list and the key file the old instructions installed.",
   dnf: "If you added the old repository under another file name, remove that file from /etc/yum.repos.d.",
-  zypper: "This removes the repository the old instructions added under the alias owncloud-client.",
+  zypper: "This removes the repository the old instructions added. zypper named it owncloud, after the section in the old .repo file.",
 };
 
 /** Remove what the instructions for the old download.owncloud.com repositories added. */
@@ -104,5 +104,5 @@ export function moveCommands(system: LinuxSystem): string {
       "# /etc/yum.repos.d/owncloud-client.repo",
     ].join("\n");
   }
-  return "sudo zypper removerepo owncloud-client";
+  return "sudo zypper removerepo owncloud";
 }

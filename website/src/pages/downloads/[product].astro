@@ -9,6 +9,15 @@ import {
   type DownloadRelease,
 } from "../../lib/catalog.ts";
 import { SURFACES, type SurfaceMeta } from "../../lib/downloads.ts";
+import {
+  SYSTEMS,
+  SYSTEM_LABELS,
+  SIGNING_KEY_FINGERPRINT,
+  installCommands,
+  pluginCommands,
+  keyCheckCommand,
+  moveCommands,
+} from "../../lib/linux-repos.ts";
 
 export async function getStaticPaths() {
   const downloads = await loadDownloads();
@@ -64,6 +73,27 @@ const buildReleaseGroups = (s: DownloadSurface): ReleaseGroup[] => {
   return groups;
 };
 const releaseGroups = surface ? buildReleaseGroups(surface) : [];
+
+// Linux package-manager panel: one block per package manager for each version
+// line, the file manager plugins, the key check and the move off the old repos.
+const repos = meta.linuxRepos;
+const repoSuites = repos
+  ? repos.suites.map((s) => ({
+      label: s.label,
+      note: s.note,
+      blocks: SYSTEMS.map((sys) => ({
+        caption: SYSTEM_LABELS[sys],
+        code: installCommands(repos.baseUrl, sys, s.suite),
+      })),
+    }))
+  : [];
+const pluginBlocks = repos
+  ? SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: pluginCommands(sys), note: repos.pluginNotes[sys] }))
+  : [];
+const keyBlocks = repos
+  ? SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: keyCheckCommand(repos.baseUrl, sys) }))
+  : [];
+const moveBlocks = SYSTEMS.map((sys) => ({ caption: SYSTEM_LABELS[sys], code: moveCommands(sys) }));
 ---
 <Base
   title={`${meta.name} releases: ownCloud`}
@@ -104,22 +134,50 @@ const releaseGroups = surface ? buildReleaseGroups(surface) : [];
         <p class="beta-banner__text">{meta.linuxRepos.beta}</p>
       </aside>
     )}
-    {meta.linuxRepos && (
+    {repos && (
       <section class="panel repo-panel">
         <h2>Install via package manager (Linux)</h2>
         <p class="repo-panel__intro">
           Add the ownCloud repository to get the desktop client through your
-          package manager, with automatic updates. {meta.linuxRepos.supportNote}
+          package manager, with automatic updates. {repos.supportNote} The same
+          instructions are on{" "}
+          <ExternalLink href={repos.installPage}>packages.owncloud.com</ExternalLink>.
         </p>
 
-        <RepoInstall line={meta.linuxRepos.current} signingKey={meta.linuxRepos.signingKey} />
-
-        {meta.linuxRepos.previous && (
-          <details class="repo-previous">
-            <summary>Still on ownCloud 6?</summary>
-            <RepoInstall line={meta.linuxRepos.previous} signingKey={meta.linuxRepos.signingKey} />
-          </details>
+        {repoSuites.map((s, i) =>
+          i === 0 ? (
+            <RepoInstall heading={s.label} blocks={s.blocks} note={s.note} />
+          ) : (
+            <details class="repo-previous">
+              <summary>Still on {s.label}?</summary>
+              <RepoInstall blocks={s.blocks} note={s.note} />
+            </details>
+          ),
         )}
+
+        <div class="repo-extra">
+          <RepoInstall
+            heading="Show sync status in your file manager"
+            intro="Install the plugin for your file manager: it marks files as synced, syncing or failed."
+            blocks={pluginBlocks}
+          />
+        </div>
+
+        <div class="repo-extra">
+          <RepoInstall
+            heading="Check the signing key"
+            intro={`The commands print the key's fingerprint. It must read ${SIGNING_KEY_FINGERPRINT}.`}
+            blocks={keyBlocks}
+          />
+        </div>
+
+        <div class="repo-extra">
+          <RepoInstall
+            heading="Moving from download.owncloud.com"
+            intro="If you installed the client from the old repositories on download.owncloud.com, remove them first, then run the install commands above."
+            blocks={moveBlocks}
+          />
+        </div>
       </section>
     )}
     {surface ? (
@@ -332,6 +390,11 @@ const releaseGroups = surface ? buildReleaseGroups(surface) : [];
     line-height: 1.6;
     max-width: 70ch;
     margin: 0 0 20px;
+  }
+  .repo-extra {
+    margin-top: 26px;
+    border-top: 1px solid var(--oc-border);
+    padding-top: 14px;
   }
   .repo-previous {
     margin-top: 22px;

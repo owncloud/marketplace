@@ -1,29 +1,44 @@
 ---
-import { aptSetup, dnfSetup } from "../lib/linux-repos.ts";
-import type { LinuxRepoLine } from "../lib/downloads.ts";
+/**
+ * A group of copyable command blocks, one per package manager, under an
+ * optional heading. Used for each version line and for the plugin, key-check
+ * and move sections of the desktop client's Linux repo panel.
+ */
+interface Block {
+  /** Caption above the block, e.g. "Debian, Ubuntu (apt)". */
+  caption: string;
+  /** Shell commands; the Copy button copies them as shown. */
+  code: string;
+  /** Optional sentence under the block. */
+  note?: string;
+}
 
 interface Props {
-  line: LinuxRepoLine;
-  signingKey: string;
+  heading?: string;
+  /** Optional sentence under the heading. */
+  intro?: string;
+  blocks: readonly Block[];
+  /** Optional sentence under all blocks. */
+  note?: string;
 }
-const { line, signingKey } = Astro.props;
-const apt = aptSetup(line.baseUrl, signingKey);
-const dnf = dnfSetup(line.baseUrl, signingKey);
+const { heading, intro, blocks, note } = Astro.props;
 ---
 <div class="repo-line">
-  <h3 class="repo-line__label">{line.label}</h3>
+  {heading && <h3 class="repo-line__label">{heading}</h3>}
+  {intro && <p class="repo-line__text">{intro}</p>}
 
-  <p class="repo-block__caption">Debian, Ubuntu (apt)</p>
-  <div class="repo-block">
-    <button class="copy-btn" type="button" aria-label="Copy apt commands">Copy</button>
-    <pre><code>{apt}</code></pre>
-  </div>
+  {blocks.map((block) => (
+    <>
+      <p class="repo-block__caption">{block.caption}</p>
+      <div class="repo-block">
+        <button class="copy-btn" type="button" aria-label={`Copy commands for ${block.caption}`}>Copy</button>
+        <pre><code>{block.code}</code></pre>
+      </div>
+      {block.note && <p class="repo-line__text repo-line__text--small">{block.note}</p>}
+    </>
+  ))}
 
-  <p class="repo-block__caption">Fedora, RHEL, openSUSE (dnf / zypper)</p>
-  <div class="repo-block">
-    <button class="copy-btn" type="button" aria-label="Copy dnf commands">Copy</button>
-    <pre><code>{dnf}</code></pre>
-  </div>
+  {note && <p class="repo-line__text">{note}</p>}
 </div>
 
 <style>
@@ -31,6 +46,17 @@ const dnf = dnfSetup(line.baseUrl, signingKey);
     font-size: 1rem;
     color: var(--oc-brand);
     margin: 4px 0 10px;
+  }
+  .repo-line__text {
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--oc-text-muted);
+    max-width: 70ch;
+    margin: 10px 0 0;
+  }
+  .repo-line__text--small {
+    font-size: 0.84rem;
+    margin-top: 6px;
   }
   .repo-block__caption {
     font-size: 0.82rem;

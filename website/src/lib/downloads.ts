@@ -1,28 +1,33 @@
 import type { Downloads } from "./catalog.ts";
+import type { LinuxSystem } from "./linux-repos.ts";
 
 /** The download surfaces, in display order, that key into a Downloads object. */
 export type SurfaceKey = Exclude<keyof Downloads, "generatedAt">;
 
-/** One apt/dnf repository line for a self-hosted package surface. */
-export interface LinuxRepoLine {
-  /** Human label, e.g. "ownCloud 7 (current)". */
+/** One version line of the desktop client's repositories. */
+export interface LinuxRepoSuite {
+  /** apt suite and rpm folder name, e.g. "7". */
+  suite: string;
+  /** Heading, e.g. "ownCloud 7 (current)". */
   label: string;
-  /** Repository base URL, trailing slash, e.g. ".../packages/desktop/7/". */
-  baseUrl: string;
+  /** One sentence shown under the commands. */
+  note: string;
 }
 
 /**
- * apt/dnf repository setup metadata for a self-hosted package surface (the
- * desktop client). The GPG key verifies both lines; `current` is shown first
- * and `previous` (when set) is offered as a collapsed secondary option.
+ * apt and rpm repository setup for a self-hosted package surface (the desktop
+ * client). The first suite is shown open, the others collapsed.
  */
 export interface LinuxRepos {
-  /** Armored GPG signing-key URL used to verify the repositories. */
-  signingKey: string;
-  current: LinuxRepoLine;
-  previous?: LinuxRepoLine;
-  /** Support floor: distro list + glibc note, shown above the commands. */
+  /** Repository root without a trailing slash; holds owncloud.asc, deb/ and rpm/. */
+  baseUrl: string;
+  /** The page that publishes the same instructions next to the repositories. */
+  installPage: string;
+  suites: readonly LinuxRepoSuite[];
+  /** Tested distributions, shown above the commands. */
   supportNote: string;
+  /** Per package manager: what the file manager plugins need. */
+  pluginNotes: Record<LinuxSystem, string>;
   /** When set, the client page shows a page-level "Beta" banner with this text. */
   beta?: string;
 }
@@ -35,33 +40,32 @@ export interface SurfaceMeta {
   repo: string;
   /** Docker Hub image (namespace/name) when the surface ships an official image. */
   dockerImage?: string;
-  /** apt/dnf repository setup, when the surface ships self-hosted Linux repos. */
+  /** apt and rpm repository setup, when the surface ships self-hosted Linux repos. */
   linuxRepos?: LinuxRepos;
 }
 
 /**
- * apt/dnf repository setup for the desktop client. Kept as a standalone export
- * (independent of the feature flag below) so tests can assert on it directly and
- * it stays the single source of the repo URLs, signing key and beta note.
+ * apt and rpm repository setup for the desktop client, served from
+ * packages.owncloud.com. The client's release pipeline fills the repositories
+ * and publishes the same instructions at `installPage`.
  */
 export const CLIENT_LINUX_REPOS: LinuxRepos = {
-  signingKey: "https://marketplace.owncloud.com/packages/desktop/owncloud.asc",
-  current: { label: "ownCloud 7 (current)", baseUrl: "https://marketplace.owncloud.com/packages/desktop/7/" },
-  previous: { label: "ownCloud 6", baseUrl: "https://marketplace.owncloud.com/packages/desktop/6/" },
+  baseUrl: "https://packages.owncloud.com/desktop",
+  installPage: "https://packages.owncloud.com/desktop/index.html",
+  suites: [
+    { suite: "7", label: "ownCloud 7 (current)", note: "Version 7 is the current one." },
+    { suite: "6", label: "ownCloud 6", note: "Version 6 gets fixes only. Pick version 7 unless you need 6." },
+  ],
   supportNote:
-    "Debian 11+, Ubuntu 20.04+, Fedora 31+, RHEL/Rocky/AlmaLinux 9+ and openSUSE Leap 15.3+ (glibc 2.30 or newer). The packages bundle Qt, OpenSSL and their other libraries; they need only a graphical desktop with OpenGL.",
+    "One signed repository serves every distribution. Each release is tested on Debian 12 and 13, Ubuntu 22.04, 24.04 and 26.04, Fedora 44 and 45, openSUSE Leap 16.0 and Rocky Linux 9, on x86_64.",
+  pluginNotes: {
+    apt: "The Dolphin plugin needs KDE Plasma 6: Debian 13, Ubuntu 26.04 or later.",
+    dnf: "On RHEL and Rocky Linux the plugins need the EPEL repository for their Python bindings. The Dolphin plugin needs KDE Plasma 6, which Fedora has and RHEL 9 and Rocky Linux 9 do not.",
+    zypper: "The Dolphin plugin needs KDE Plasma 6: openSUSE Leap 16.0 or later.",
+  },
   beta:
-    "The Linux package-manager repositories below are being rolled out — the repository URLs or signing key may still change, and the commands may not work yet. The Windows, macOS and Linux binary downloads are unaffected.",
+    "The package repositories open with the next desktop client release. Until then the commands below fail. The Windows, macOS and Linux downloads in the release history are unaffected.",
 };
-
-/**
- * Build-time flag gating the still-beta Linux package-manager section. Off by
- * default (live), so the section is hidden everywhere unless a deploy explicitly
- * sets MARKETPLACE_SHOW_LINUX_REPOS=true — the staging fork does this via a
- * GitHub Actions repository variable wired through in deploy.yml. Read once at
- * module load; this module is evaluated by Node during `astro build`.
- */
-const SHOW_LINUX_REPOS = process.env.MARKETPLACE_SHOW_LINUX_REPOS === "true";
 
 /**
  * Display order and labels for the download surfaces, shared by the downloads
@@ -76,7 +80,7 @@ export const SURFACES: readonly SurfaceMeta[] = [
     name: "Desktop Client",
     tagline: "Sync files on Windows, macOS and Linux",
     repo: "owncloud/client",
-    linuxRepos: SHOW_LINUX_REPOS ? CLIENT_LINUX_REPOS : undefined,
+    linuxRepos: CLIENT_LINUX_REPOS,
   },
   { key: "android", name: "Android", tagline: "ownCloud for phones and tablets", repo: "owncloud/android" },
   { key: "ios", name: "iOS", tagline: "ownCloud for iPhone and iPad", repo: "owncloud/ios-app" },

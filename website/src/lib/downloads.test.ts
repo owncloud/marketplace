@@ -2,39 +2,27 @@ import { describe, it, expect } from "vitest";
 import { SURFACES, CLIENT_LINUX_REPOS } from "./downloads.ts";
 
 describe("client Linux repo metadata", () => {
-  it("points the current line at the v7 marketplace repo", () => {
-    expect(CLIENT_LINUX_REPOS.current.baseUrl).toBe(
-      "https://marketplace.owncloud.com/packages/desktop/7/",
-    );
+  it("points at the repositories on packages.owncloud.com", () => {
+    expect(CLIENT_LINUX_REPOS.baseUrl).toBe("https://packages.owncloud.com/desktop");
+    expect(CLIENT_LINUX_REPOS.installPage).toBe("https://packages.owncloud.com/desktop/index.html");
   });
 
-  it("offers the v6 line as the previous option", () => {
-    expect(CLIENT_LINUX_REPOS.previous?.baseUrl).toBe(
-      "https://marketplace.owncloud.com/packages/desktop/6/",
-    );
+  it("offers version 7 first, then version 6", () => {
+    expect(CLIENT_LINUX_REPOS.suites.map((s) => s.suite)).toEqual(["7", "6"]);
   });
 
-  it("verifies repos against the armored marketplace signing key", () => {
-    expect(CLIENT_LINUX_REPOS.signingKey).toBe(
-      "https://marketplace.owncloud.com/packages/desktop/owncloud.asc",
-    );
-  });
-
-  it("carries a non-empty beta note while the repos are being rolled out", () => {
-    expect(CLIENT_LINUX_REPOS.beta).toBeTruthy();
-    expect(typeof CLIENT_LINUX_REPOS.beta).toBe("string");
+  it("names no URL of the old marketplace package plan", () => {
+    expect(JSON.stringify(CLIENT_LINUX_REPOS)).not.toContain("marketplace.owncloud.com/packages");
   });
 });
 
-describe("Linux repo feature flag", () => {
-  // The test run does not set MARKETPLACE_SHOW_LINUX_REPOS, so the flag is off —
-  // this is the live/default behaviour: the section is hidden everywhere.
-  it("hides linuxRepos on the client surface by default (flag off)", () => {
+describe("Linux repo panel", () => {
+  it("shows the repositories on the client surface", () => {
     const client = SURFACES.find((s) => s.key === "client");
-    expect(client?.linuxRepos).toBeUndefined();
+    expect(client?.linuxRepos).toBe(CLIENT_LINUX_REPOS);
   });
 
-  it("no surface declares linuxRepos while the flag is off", () => {
-    expect(SURFACES.every((s) => s.linuxRepos === undefined)).toBe(true);
+  it("shows them on no other surface", () => {
+    expect(SURFACES.filter((s) => s.linuxRepos).map((s) => s.key)).toEqual(["client"]);
   });
 });

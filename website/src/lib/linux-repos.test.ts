@@ -1,42 +1,94 @@
 import { describe, it, expect } from "vitest";
-import { aptSetup, dnfSetup } from "./linux-repos.ts";
+import {
+  SYSTEMS,
+  SIGNING_KEY_FINGERPRINT,
+  installCommands,
+  pluginCommands,
+  keyCheckCommand,
+  moveCommands,
+  MOVE_NOTES,
+} from "./linux-repos.ts";
 
-const URL = "https://marketplace.owncloud.com/packages/desktop/7/";
-const KEY = "https://marketplace.owncloud.com/packages/desktop/owncloud.asc";
+const BASE = "https://packages.owncloud.com/desktop";
 
-describe("aptSetup", () => {
-  const out = aptSetup(URL, KEY);
-
-  it("downloads the signing key into the apt keyring", () => {
-    expect(out).toContain(`curl -fsSL ${KEY} -o /etc/apt/keyrings/owncloud.asc`);
-  });
-
-  it("writes a signed-by source referencing the flat repo", () => {
+describe("installCommands", () => {
+  it("writes a deb822 source for the suite, signed by the downloaded key", () => {
+    const out = installCommands(BASE, "apt", "6");
+    expect(out).toContain(`wget -qO- ${BASE}/owncloud.asc \\\n  | sudo tee /etc/apt/keyrings/owncloud.asc > /dev/null`);
     expect(out).toContain(
-      `deb [signed-by=/etc/apt/keyrings/owncloud.asc] ${URL} ./`,
+      [
+        "sudo tee /etc/apt/sources.list.d/owncloud-client.sources > /dev/null <<EOF",
+        "Types: deb",
+        `URIs: ${BASE}/deb`,
+        "Suites: 6",
+        "Components: main",
+        "Signed-By: /etc/apt/keyrings/owncloud.asc",
+        "EOF",
+      ].join("\n"),
     );
+    expect(out).toContain("sudo apt install owncloud-client");
   });
 
-  it("installs the owncloud-client package", () => {
-    expect(out).toContain("apt install owncloud-client");
+  it("downloads the suite's .repo file for dnf", () => {
+    const out = installCommands(BASE, "dnf", "7");
+    expect(out).toContain(`sudo rpm --import ${BASE}/owncloud.asc`);
+    expect(out).toContain(
+      `sudo curl -fsSLo /etc/yum.repos.d/owncloud-client.repo \\\n  ${BASE}/rpm/7/owncloud-client.repo`,
+    );
+    expect(out).toContain("sudo dnf install owncloud-client");
+  });
+
+  it("adds the suite's .repo file with zypper", () => {
+    const out = installCommands(BASE, "zypper", "6");
+    expect(out).toContain(`sudo rpm --import ${BASE}/owncloud.asc`);
+    expect(out).toContain(`sudo zypper addrepo ${BASE}/rpm/6/owncloud-client.repo`);
+    expect(out).toContain("sudo zypper install owncloud-client");
+  });
+
+  it("carries no shell prompts or display markers", () => {
+    for (const sys of SYSTEMS) {
+      for (const line of installCommands(BASE, sys, "7").split("\n")) {
+        expect(line).not.toMatch(/^(\$|>) /);
+      }
+    }
   });
 });
 
-describe("dnfSetup", () => {
-  const out = dnfSetup(URL, KEY);
+describe("pluginCommands", () => {
+  it("installs all four file manager plugins with the system's tool", () => {
+    for (const sys of SYSTEMS) {
+      const out = pluginCommands(sys);
+      for (const fm of ["nautilus", "nemo", "caja", "dolphin"]) {
+        expect(out).toContain(`sudo ${sys} install owncloud-client-${fm}`);
+      }
+    }
+  });
+});
 
-  it("writes a .repo file with the base url", () => {
-    expect(out).toContain("/etc/yum.repos.d/owncloud-client.repo");
-    expect(out).toContain(`baseurl=${URL}`);
+describe("keyCheckCommand", () => {
+  it("checks the published key before anything trusts it", () => {
+    expect(keyCheckCommand(BASE, "apt")).toBe(`wget -qO- ${BASE}/owncloud.asc | gpg --show-keys`);
+    expect(keyCheckCommand(BASE, "dnf")).toBe(`curl -fsSL ${BASE}/owncloud.asc | gpg --show-keys`);
+    expect(keyCheckCommand(BASE, "zypper")).toBe(`curl -fsSL ${BASE}/owncloud.asc | gpg --show-keys`);
   });
 
-  it("enables gpg verification against the signing key", () => {
-    expect(out).toContain("gpgcheck=1");
-    expect(out).toContain(`gpgkey=${KEY}`);
+  it("names the key the repositories are signed with", () => {
+    expect(SIGNING_KEY_FINGERPRINT).toBe("F05F 7DD7 953A 07DF 3657 9DAA 498C 45EB E94E 7B37");
   });
+});
 
-  it("installs via dnf (with a zypper note)", () => {
-    expect(out).toContain("dnf install owncloud-client");
-    expect(out).toContain("zypper");
+describe("moveCommands", () => {
+  it("removes what the old download.owncloud.com instructions added", () => {
+    expect(moveCommands("apt")).toContain("/etc/apt/sources.list.d/owncloud-client.list");
+    expect(moveCommands("apt")).toContain("/etc/apt/trusted.gpg.d/owncloud-client.gpg");
+    // The old .repo files' section is [owncloud], which zypper takes as the alias.
+    expect(moveCommands("zypper")).toBe("sudo zypper removerepo owncloud");
+    expect(moveCommands("dnf")).toMatch(/^# /);
+  });
+});
+
+describe("MOVE_NOTES", () => {
+  it("tells dnf users to remove an old repo file under another name", () => {
+    expect(MOVE_NOTES.dnf).toContain("/etc/yum.repos.d");
   });
 });

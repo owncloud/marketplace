@@ -11,7 +11,7 @@ tags:
     - keyboard
     - navigation
     - productivity
-minOCIS: 7.0.0
+minOCIS: 7.2.0
 resources:
     - label: GitHub
       icon: github

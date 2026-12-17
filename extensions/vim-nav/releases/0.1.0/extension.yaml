@@ -5,8 +5,8 @@ description: Navigate, select, open, copy, move, delete and create files and fol
 license: Apache-2.0
 version: 0.1.0
 authors:
-    - name: ownCloud GmbH
-      url: https://owncloud.com
+    - name: Matteo Sonnenholzner
+      url: https://github.com/mzner
 tags:
     - keyboard
     - navigation

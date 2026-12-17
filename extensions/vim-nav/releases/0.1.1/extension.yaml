@@ -1,0 +1,18 @@
+id: com.github.owncloud.web-extensions.vim-nav
+name: Vim Nav
+subtitle: Vim-style keyboard navigation for the ownCloud file list.
+description: Navigate, select, open, copy, move, delete and create files and folders using Vim-style keyboard shortcuts. Press ? to open a shortcuts reference.
+license: Apache-2.0
+version: 0.1.1
+authors:
+    - name: Matteo Sonnenholzner
+      url: https://github.com/mzner
+tags:
+    - keyboard
+    - navigation
+    - productivity
+minOCIS: 7.2.0
+resources:
+    - label: GitHub
+      icon: github
+      url: https://github.com/owncloud/web-extensions/tree/main/packages/web-app-vim-nav

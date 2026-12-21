@@ -2,9 +2,6 @@ import { defineConfig } from "astro/config";
 
 // Build-time env vars:
 //   MARKETPLACE_SITE_URL / MARKETPLACE_BASE_PATH — site origin + base path (below).
-//   MARKETPLACE_SHOW_LINUX_REPOS=true — reveal the still-beta Linux
-//     package-manager section on the client download page (default off; consumed
-//     in src/lib/downloads.ts). Local preview: MARKETPLACE_SHOW_LINUX_REPOS=true npm run build
 // site/base are overridable for GitHub Pages project-site hosting.
 export default defineConfig({
   site: process.env.MARKETPLACE_SITE_URL ?? "https://owncloud.github.io",

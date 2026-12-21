@@ -74,10 +74,6 @@ jobs:
         env:
           MARKETPLACE_SITE_URL: ${{ steps.pages.outputs.origin }}
           MARKETPLACE_BASE_PATH: ${{ steps.pages.outputs.base_path }}
-          # Gates the still-beta Linux package-manager section. Unset on the live
-          # repo (→ hidden); the staging fork sets the SHOW_LINUX_REPOS repo
-          # variable to "true" to reveal it. Same workflow file in both repos.
-          MARKETPLACE_SHOW_LINUX_REPOS: ${{ vars.SHOW_LINUX_REPOS }}
         run: cd website && npm run build
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:

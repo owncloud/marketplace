@@ -1,6 +1,184 @@
 {
-  "generated_at": "2026-12-22T06:29:20.824Z",
+  "generated_at": "2026-12-23T06:29:14.455Z",
   "ocis": [
+    {
+      "tag_name": "v8.0.12",
+      "name": "v8.0.12",
+      "published_at": "2026-12-22T13:27:33Z",
+      "html_url": "https://github.com/owncloud/ocis/releases/tag/v8.0.12",
+      "assets": [
+        {
+          "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
+          "size": 77879,
+          "download_count": 1
+        },
+        {
+          "name": "ocis-8.0.12-darwin-amd64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-darwin-amd64",
+          "size": 148708784,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-darwin-amd64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-darwin-amd64.sha256",
+          "size": 91,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-darwin-arm64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-darwin-arm64",
+          "size": 142253138,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-darwin-arm64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-darwin-arm64.sha256",
+          "size": 91,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-386",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-386",
+          "size": 140054690,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-386.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-386.sha256",
+          "size": 88,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-amd64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-amd64",
+          "size": 149711680,
+          "download_count": 4
+        },
+        {
+          "name": "ocis-8.0.12-linux-amd64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-amd64.sha256",
+          "size": 90,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-arm",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-arm",
+          "size": 139526306,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-arm.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-arm.sha256",
+          "size": 88,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-arm64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-arm64",
+          "size": 153682222,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-8.0.12-linux-arm64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/ocis-8.0.12-linux-arm64.sha256",
+          "size": 90,
+          "download_count": 2
+        },
+        {
+          "name": "third-party-licenses.tar.gz",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.12/third-party-licenses.tar.gz",
+          "size": 693925,
+          "download_count": 2
+        }
+      ]
+    },
+    {
+      "tag_name": "v9.0.0",
+      "name": "v9.0.0",
+      "published_at": "2026-12-22T15:17:40Z",
+      "html_url": "https://github.com/owncloud/ocis/releases/tag/v9.0.0",
+      "assets": [
+        {
+          "name": "ocis-9.0.0-darwin-amd64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-darwin-amd64",
+          "size": 147004832,
+          "download_count": 3
+        },
+        {
+          "name": "ocis-9.0.0-darwin-amd64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-darwin-amd64.sha256",
+          "size": 90,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-9.0.0-darwin-arm64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-darwin-arm64",
+          "size": 140428530,
+          "download_count": 3
+        },
+        {
+          "name": "ocis-9.0.0-darwin-arm64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-darwin-arm64.sha256",
+          "size": 90,
+          "download_count": 4
+        },
+        {
+          "name": "ocis-9.0.0-linux-386",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-386",
+          "size": 136450210,
+          "download_count": 4
+        },
+        {
+          "name": "ocis-9.0.0-linux-386.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-386.sha256",
+          "size": 87,
+          "download_count": 2
+        },
+        {
+          "name": "ocis-9.0.0-linux-amd64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-amd64",
+          "size": 146200544,
+          "download_count": 42
+        },
+        {
+          "name": "ocis-9.0.0-linux-amd64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-amd64.sha256",
+          "size": 89,
+          "download_count": 13
+        },
+        {
+          "name": "ocis-9.0.0-linux-arm",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-arm",
+          "size": 135921826,
+          "download_count": 5
+        },
+        {
+          "name": "ocis-9.0.0-linux-arm.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-arm.sha256",
+          "size": 87,
+          "download_count": 3
+        },
+        {
+          "name": "ocis-9.0.0-linux-arm64",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-arm64",
+          "size": 150143278,
+          "download_count": 9
+        },
+        {
+          "name": "ocis-9.0.0-linux-arm64.sha256",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/ocis-9.0.0-linux-arm64.sha256",
+          "size": 89,
+          "download_count": 4
+        },
+        {
+          "name": "third-party-licenses.tar.gz",
+          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v9.0.0/third-party-licenses.tar.gz",
+          "size": 391077,
+          "download_count": 4
+        }
+      ]
+    },
     {
       "tag_name": "v8.2.4",
       "name": "v8.2.4",
@@ -17,7 +195,7 @@
           "name": "ocis-8.2.4-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-darwin-amd64",
           "size": 144341616,
-          "download_count": 115
+          "download_count": 116
         },
         {
           "name": "ocis-8.2.4-darwin-amd64.sha256",
@@ -29,7 +207,7 @@
           "name": "ocis-8.2.4-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-darwin-arm64",
           "size": 137752786,
-          "download_count": 59
+          "download_count": 61
         },
         {
           "name": "ocis-8.2.4-darwin-arm64.sha256",
@@ -41,7 +219,7 @@
           "name": "ocis-8.2.4-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-386",
           "size": 135569570,
-          "download_count": 49
+          "download_count": 52
         },
         {
           "name": "ocis-8.2.4-linux-386.sha256",
@@ -53,31 +231,31 @@
           "name": "ocis-8.2.4-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-amd64",
           "size": 145328768,
-          "download_count": 703
+          "download_count": 735
         },
         {
           "name": "ocis-8.2.4-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-amd64.sha256",
           "size": 89,
-          "download_count": 172
+          "download_count": 175
         },
         {
           "name": "ocis-8.2.4-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm",
           "size": 135004322,
-          "download_count": 29
+          "download_count": 31
         },
         {
           "name": "ocis-8.2.4-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm.sha256",
           "size": 87,
-          "download_count": 12
+          "download_count": 13
         },
         {
           "name": "ocis-8.2.4-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.4/ocis-8.2.4-linux-arm64",
           "size": 149356846,
-          "download_count": 111
+          "download_count": 115
         },
         {
           "name": "ocis-8.2.4-linux-arm64.sha256",
@@ -145,13 +323,13 @@
           "name": "ocis-8.0.11-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.11/ocis-8.0.11-linux-amd64",
           "size": 149630208,
-          "download_count": 61
+          "download_count": 62
         },
         {
           "name": "ocis-8.0.11-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.11/ocis-8.0.11-linux-amd64.sha256",
           "size": 90,
-          "download_count": 24
+          "download_count": 25
         },
         {
           "name": "ocis-8.0.11-linux-arm",
@@ -237,13 +415,13 @@
           "name": "ocis-8.2.3-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.3/ocis-8.2.3-linux-amd64",
           "size": 150339368,
-          "download_count": 768
+          "download_count": 770
         },
         {
           "name": "ocis-8.2.3-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.2.3/ocis-8.2.3-linux-amd64.sha256",
           "size": 89,
-          "download_count": 148
+          "download_count": 149
         },
         {
           "name": "ocis-8.2.3-linux-arm",
@@ -905,7 +1083,7 @@
           "name": "ocis-8.0.7-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.7/ocis-8.0.7-linux-arm64",
           "size": 142868833,
-          "download_count": 41
+          "download_count": 42
         },
         {
           "name": "ocis-8.0.7-linux-arm64.sha256",
@@ -1065,13 +1243,13 @@
           "name": "ocis-8.1.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.1.0/ocis-8.1.0-linux-amd64",
           "size": 139492208,
-          "download_count": 687
+          "download_count": 688
         },
         {
           "name": "ocis-8.1.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.1.0/ocis-8.1.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 65
+          "download_count": 66
         },
         {
           "name": "ocis-8.1.0-linux-arm",
@@ -1273,7 +1451,7 @@
           "name": "ocis-8.0.4-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.4/ocis-8.0.4-linux-arm64",
           "size": 142475617,
-          "download_count": 233
+          "download_count": 235
         },
         {
           "name": "ocis-8.0.4-linux-arm64.sha256",
@@ -1617,13 +1795,13 @@
           "name": "ocis-8.0.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.0/ocis-8.0.0-linux-amd64",
           "size": 149937280,
-          "download_count": 345
+          "download_count": 346
         },
         {
           "name": "ocis-8.0.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v8.0.0/ocis-8.0.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 40
+          "download_count": 41
         },
         {
           "name": "ocis-8.0.0-linux-arm",
@@ -1801,7 +1979,7 @@
           "name": "ocis-7.3.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.3.1/ocis-7.3.1-linux-amd64",
           "size": 130072072,
-          "download_count": 724
+          "download_count": 725
         },
         {
           "name": "ocis-7.3.1-linux-amd64.sha256",
@@ -2127,85 +2305,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 37
+          "download_count": 39
         },
         {
           "name": "ocis-7.1.3-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-darwin-amd64",
           "size": 119025440,
-          "download_count": 30
+          "download_count": 32
         },
         {
           "name": "ocis-7.1.3-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-7.1.3-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-darwin-arm64",
           "size": 116577650,
-          "download_count": 30
+          "download_count": 32
         },
         {
           "name": "ocis-7.1.3-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-7.1.3-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-386",
           "size": 112201880,
-          "download_count": 33
+          "download_count": 35
         },
         {
           "name": "ocis-7.1.3-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-386.sha256",
           "size": 87,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-7.1.3-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-amd64",
           "size": 120034288,
-          "download_count": 537
+          "download_count": 539
         },
         {
           "name": "ocis-7.1.3-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-amd64.sha256",
           "size": 89,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-7.1.3-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-arm",
           "size": 112197784,
-          "download_count": 29
+          "download_count": 31
         },
         {
           "name": "ocis-7.1.3-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-arm.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-7.1.3-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-arm64",
           "size": 127598913,
-          "download_count": 90
+          "download_count": 92
         },
         {
           "name": "ocis-7.1.3-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/ocis-7.1.3-linux-arm64.sha256",
           "size": 89,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.3/third-party-licenses.tar.gz",
           "size": 710185,
-          "download_count": 18
+          "download_count": 20
         }
       ]
     },
@@ -2219,85 +2397,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 37
+          "download_count": 39
         },
         {
           "name": "ocis-7.1.2-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-darwin-amd64",
           "size": 112842064,
-          "download_count": 45
+          "download_count": 47
         },
         {
           "name": "ocis-7.1.2-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-7.1.2-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-darwin-arm64",
           "size": 110350114,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-7.1.2-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-7.1.2-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-386",
           "size": 106029208,
-          "download_count": 41
+          "download_count": 43
         },
         {
           "name": "ocis-7.1.2-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-386.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-7.1.2-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-amd64",
           "size": 113849136,
-          "download_count": 4109
+          "download_count": 4111
         },
         {
           "name": "ocis-7.1.2-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-amd64.sha256",
           "size": 89,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-7.1.2-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-arm",
           "size": 105906328,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-7.1.2-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.1.2-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-arm64",
           "size": 121438529,
-          "download_count": 91
+          "download_count": 93
         },
         {
           "name": "ocis-7.1.2-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/ocis-7.1.2-linux-arm64.sha256",
           "size": 89,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.2/third-party-licenses.tar.gz",
           "size": 716510,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -2311,85 +2489,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-7.1.1-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-darwin-amd64",
           "size": 112842048,
-          "download_count": 28
+          "download_count": 30
         },
         {
           "name": "ocis-7.1.1-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-7.1.1-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-darwin-arm64",
           "size": 110350082,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-7.1.1-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-7.1.1-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-386",
           "size": 106021016,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-7.1.1-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-7.1.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-amd64",
           "size": 113849136,
-          "download_count": 306
+          "download_count": 311
         },
         {
           "name": "ocis-7.1.1-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-amd64.sha256",
           "size": 89,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-7.1.1-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-arm",
           "size": 105906328,
-          "download_count": 23
+          "download_count": 25
         },
         {
           "name": "ocis-7.1.1-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.1.1-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-arm64",
           "size": 121438529,
-          "download_count": 47
+          "download_count": 49
         },
         {
           "name": "ocis-7.1.1-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/ocis-7.1.1-linux-arm64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.1/third-party-licenses.tar.gz",
           "size": 716354,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -2403,85 +2581,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-7.1.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-darwin-amd64",
           "size": 112825664,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-7.1.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.1.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-darwin-arm64",
           "size": 110333570,
-          "download_count": 25
+          "download_count": 28
         },
         {
           "name": "ocis-7.1.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.1.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-386",
           "size": 106004632,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-7.1.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-386.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.1.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-amd64",
           "size": 113832752,
-          "download_count": 243
+          "download_count": 245
         },
         {
           "name": "ocis-7.1.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-7.1.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-arm",
           "size": 105906328,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-7.1.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-7.1.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-arm64",
           "size": 121438529,
-          "download_count": 32
+          "download_count": 34
         },
         {
           "name": "ocis-7.1.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/ocis-7.1.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.1.0/third-party-licenses.tar.gz",
           "size": 695647,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -2495,85 +2673,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 32
+          "download_count": 34
         },
         {
           "name": "ocis-7.0.1-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-darwin-amd64",
           "size": 112315104,
-          "download_count": 25
+          "download_count": 27
         },
         {
           "name": "ocis-7.0.1-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.0.1-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-darwin-arm64",
           "size": 109827282,
-          "download_count": 31
+          "download_count": 33
         },
         {
           "name": "ocis-7.0.1-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-7.0.1-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-386",
           "size": 105517208,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-7.0.1-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-7.0.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-amd64",
           "size": 113296328,
-          "download_count": 142
+          "download_count": 144
         },
         {
           "name": "ocis-7.0.1-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-amd64.sha256",
           "size": 89,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-7.0.1-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-arm",
           "size": 105447576,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-7.0.1-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.0.1-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-arm64",
           "size": 120914241,
-          "download_count": 35
+          "download_count": 37
         },
         {
           "name": "ocis-7.0.1-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/ocis-7.0.1-linux-arm64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.1/third-party-licenses.tar.gz",
           "size": 727999,
-          "download_count": 18
+          "download_count": 20
         }
       ]
     },
@@ -2587,85 +2765,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 12
+          "download_count": 14
         },
         {
           "name": "ocis-6.5.1-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-darwin-amd64",
           "size": 111001040,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.5.1-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.5.1-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-darwin-arm64",
           "size": 108594274,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.5.1-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-6.5.1-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-386",
           "size": 104251544,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.5.1-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-386.sha256",
           "size": 87,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-6.5.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-amd64",
           "size": 111947008,
-          "download_count": 28
+          "download_count": 30
         },
         {
           "name": "ocis-6.5.1-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-amd64.sha256",
           "size": 89,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-6.5.1-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-arm",
           "size": 104071320,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.5.1-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-arm.sha256",
           "size": 87,
-          "download_count": 12
+          "download_count": 14
         },
         {
           "name": "ocis-6.5.1-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-arm64",
           "size": 119603521,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.5.1-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/ocis-6.5.1-linux-arm64.sha256",
           "size": 89,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.1/third-party-licenses.tar.gz",
           "size": 829611,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -2679,85 +2857,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 33
+          "download_count": 35
         },
         {
           "name": "ocis-7.0.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-darwin-amd64",
           "size": 111305360,
-          "download_count": 27
+          "download_count": 29
         },
         {
           "name": "ocis-7.0.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-7.0.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-darwin-arm64",
           "size": 108817874,
-          "download_count": 27
+          "download_count": 29
         },
         {
           "name": "ocis-7.0.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-7.0.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-386",
           "size": 104513688,
-          "download_count": 38
+          "download_count": 40
         },
         {
           "name": "ocis-7.0.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-7.0.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-amd64",
           "size": 112292808,
-          "download_count": 431
+          "download_count": 433
         },
         {
           "name": "ocis-7.0.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 27
+          "download_count": 29
         },
         {
           "name": "ocis-7.0.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-arm",
           "size": 104464536,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-7.0.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-7.0.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-arm64",
           "size": 119931201,
-          "download_count": 128
+          "download_count": 130
         },
         {
           "name": "ocis-7.0.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/ocis-7.0.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v7.0.0/third-party-licenses.tar.gz",
           "size": 735477,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -2771,85 +2949,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-5.0.9-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-darwin-amd64",
           "size": 101818656,
-          "download_count": 24
+          "download_count": 26
         },
         {
           "name": "ocis-5.0.9-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.9-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-darwin-arm64",
           "size": 99513106,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-5.0.9-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.9-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-386",
           "size": 93831320,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-5.0.9-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-386.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.9-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-amd64",
           "size": 101482816,
-          "download_count": 1050
+          "download_count": 1053
         },
         {
           "name": "ocis-5.0.9-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-amd64.sha256",
           "size": 89,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-5.0.9-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-arm",
           "size": 93716632,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-5.0.9-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.9-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-arm64",
           "size": 108790081,
-          "download_count": 94
+          "download_count": 96
         },
         {
           "name": "ocis-5.0.9-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/ocis-5.0.9-linux-arm64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.9/third-party-licenses.tar.gz",
           "size": 828430,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -2863,85 +3041,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-6.6.1-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-darwin-amd64",
           "size": 110707888,
-          "download_count": 25
+          "download_count": 27
         },
         {
           "name": "ocis-6.6.1-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.6.1-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-darwin-arm64",
           "size": 108261250,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-6.6.1-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.6.1-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-386",
           "size": 103956632,
-          "download_count": 33
+          "download_count": 35
         },
         {
           "name": "ocis-6.6.1-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.6.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-amd64",
           "size": 111703016,
-          "download_count": 176
+          "download_count": 178
         },
         {
           "name": "ocis-6.6.1-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-amd64.sha256",
           "size": 89,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.6.1-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-arm",
           "size": 103874712,
-          "download_count": 28
+          "download_count": 30
         },
         {
           "name": "ocis-6.6.1-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-arm.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.6.1-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-arm64",
           "size": 119341377,
-          "download_count": 76
+          "download_count": 78
         },
         {
           "name": "ocis-6.6.1-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/ocis-6.6.1-linux-arm64.sha256",
           "size": 89,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.1/third-party-licenses.tar.gz",
           "size": 725420,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -2955,85 +3133,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.6.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-darwin-amd64",
           "size": 110703584,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-6.6.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-6.6.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-darwin-arm64",
           "size": 108244498,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.6.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-6.6.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-386",
           "size": 103948440,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.6.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-386.sha256",
           "size": 87,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-6.6.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-amd64",
           "size": 111690632,
-          "download_count": 37
+          "download_count": 39
         },
         {
           "name": "ocis-6.6.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.6.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-arm",
           "size": 103874712,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-6.6.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.6.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-arm64",
           "size": 119210305,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-6.6.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/ocis-6.6.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.6.0/third-party-licenses.tar.gz",
           "size": 727408,
-          "download_count": 15
+          "download_count": 17
         }
       ]
     },
@@ -3047,85 +3225,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.5.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-darwin-amd64",
           "size": 109983024,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-6.5.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.5.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-darwin-arm64",
           "size": 107568322,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-6.5.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.5.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-386",
           "size": 103239832,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-6.5.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.5.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-amd64",
           "size": 110931200,
-          "download_count": 154
+          "download_count": 156
         },
         {
           "name": "ocis-6.5.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.5.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-arm",
           "size": 103022744,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-6.5.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.5.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-arm64",
           "size": 118554945,
-          "download_count": 38
+          "download_count": 40
         },
         {
           "name": "ocis-6.5.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/ocis-6.5.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.5.0/third-party-licenses.tar.gz",
           "size": 847536,
-          "download_count": 15
+          "download_count": 17
         }
       ]
     },
@@ -3139,85 +3317,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 10
+          "download_count": 12
         },
         {
           "name": "ocis-5.0.8-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-darwin-amd64",
           "size": 101806208,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.8-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 12
+          "download_count": 14
         },
         {
           "name": "ocis-5.0.8-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-darwin-arm64",
           "size": 99512946,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.8-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 12
+          "download_count": 14
         },
         {
           "name": "ocis-5.0.8-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-386",
           "size": 93823128,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-5.0.8-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-386.sha256",
           "size": 87,
-          "download_count": 12
+          "download_count": 14
         },
         {
           "name": "ocis-5.0.8-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-amd64",
           "size": 101474432,
-          "download_count": 34
+          "download_count": 36
         },
         {
           "name": "ocis-5.0.8-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-amd64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.8-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-arm",
           "size": 93716632,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.8-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-arm.sha256",
           "size": 87,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-5.0.8-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-arm64",
           "size": 108790081,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-5.0.8-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/ocis-5.0.8-linux-arm64.sha256",
           "size": 89,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.8/third-party-licenses.tar.gz",
           "size": 818617,
-          "download_count": 14
+          "download_count": 16
         }
       ]
     },
@@ -3231,85 +3409,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 60
+          "download_count": 63
         },
         {
           "name": "ocis-6.4.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-darwin-amd64",
           "size": 109860928,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-6.4.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.4.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-darwin-arm64",
           "size": 107478274,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.4.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.4.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-386",
           "size": 103153816,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.4.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-386.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.4.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-amd64",
           "size": 110802432,
-          "download_count": 180
+          "download_count": 182
         },
         {
           "name": "ocis-6.4.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.4.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-arm",
           "size": 102957208,
-          "download_count": 25
+          "download_count": 27
         },
         {
           "name": "ocis-6.4.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.4.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-arm64",
           "size": 118489409,
-          "download_count": 43
+          "download_count": 45
         },
         {
           "name": "ocis-6.4.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/ocis-6.4.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.4.0/third-party-licenses.tar.gz",
           "size": 840102,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -3323,85 +3501,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 13
+          "download_count": 15
         },
         {
           "name": "ocis-5.0.7-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-darwin-amd64",
           "size": 101806192,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-5.0.7-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.7-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-darwin-arm64",
           "size": 99512946,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-5.0.7-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.7-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-386",
           "size": 93814936,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.7-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-386.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.7-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-amd64",
           "size": 101470304,
-          "download_count": 81
+          "download_count": 83
         },
         {
           "name": "ocis-5.0.7-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-amd64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.7-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-arm",
           "size": 93716632,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.7-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-arm.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.7-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-arm64",
           "size": 108790081,
-          "download_count": 33
+          "download_count": 35
         },
         {
           "name": "ocis-5.0.7-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/ocis-5.0.7-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.7/third-party-licenses.tar.gz",
           "size": 840649,
-          "download_count": 18
+          "download_count": 20
         }
       ]
     },
@@ -3415,85 +3593,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-6.3.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-darwin-amd64",
           "size": 109474240,
-          "download_count": 24
+          "download_count": 26
         },
         {
           "name": "ocis-6.3.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.3.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-darwin-arm64",
           "size": 107105026,
-          "download_count": 23
+          "download_count": 25
         },
         {
           "name": "ocis-6.3.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.3.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-386",
           "size": 103075992,
-          "download_count": 29
+          "download_count": 31
         },
         {
           "name": "ocis-6.3.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.3.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-amd64",
           "size": 110720352,
-          "download_count": 250
+          "download_count": 252
         },
         {
           "name": "ocis-6.3.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.3.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-arm",
           "size": 102957208,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.3.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.3.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-arm64",
           "size": 118423873,
-          "download_count": 43
+          "download_count": 45
         },
         {
           "name": "ocis-6.3.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/ocis-6.3.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.3.0/third-party-licenses.tar.gz",
           "size": 854181,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -3507,85 +3685,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-6.2.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-darwin-amd64",
           "size": 108739184,
-          "download_count": 38
+          "download_count": 40
         },
         {
           "name": "ocis-6.2.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.2.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-darwin-arm64",
           "size": 106413746,
-          "download_count": 40
+          "download_count": 42
         },
         {
           "name": "ocis-6.2.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.2.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-386",
           "size": 102408344,
-          "download_count": 48
+          "download_count": 50
         },
         {
           "name": "ocis-6.2.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-386.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.2.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-amd64",
           "size": 110003392,
-          "download_count": 305
+          "download_count": 307
         },
         {
           "name": "ocis-6.2.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.2.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-arm",
           "size": 102236312,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-6.2.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.2.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-arm64",
           "size": 117637441,
-          "download_count": 65
+          "download_count": 67
         },
         {
           "name": "ocis-6.2.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/ocis-6.2.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.2.0/third-party-licenses.tar.gz",
           "size": 837499,
-          "download_count": 18
+          "download_count": 20
         }
       ]
     },
@@ -3599,85 +3777,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-5.0.6-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-darwin-amd64",
           "size": 101797936,
-          "download_count": 32
+          "download_count": 34
         },
         {
           "name": "ocis-5.0.6-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.6-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-darwin-arm64",
           "size": 99512882,
-          "download_count": 32
+          "download_count": 34
         },
         {
           "name": "ocis-5.0.6-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.6-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-386",
           "size": 93814936,
-          "download_count": 28
+          "download_count": 30
         },
         {
           "name": "ocis-5.0.6-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.6-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-amd64",
           "size": 101470336,
-          "download_count": 64
+          "download_count": 66
         },
         {
           "name": "ocis-5.0.6-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-amd64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.6-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-arm",
           "size": 93716632,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.6-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-arm.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.6-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-arm64",
           "size": 108790081,
-          "download_count": 34
+          "download_count": 36
         },
         {
           "name": "ocis-5.0.6-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/ocis-5.0.6-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.6/third-party-licenses.tar.gz",
           "size": 850220,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -3691,85 +3869,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-6.1.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-darwin-amd64",
           "size": 109224704,
-          "download_count": 36
+          "download_count": 38
         },
         {
           "name": "ocis-6.1.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.1.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-darwin-arm64",
           "size": 106886562,
-          "download_count": 36
+          "download_count": 38
         },
         {
           "name": "ocis-6.1.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-6.1.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-386",
           "size": 102727832,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-6.1.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-386.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.1.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-amd64",
           "size": 110488544,
-          "download_count": 170
+          "download_count": 172
         },
         {
           "name": "ocis-6.1.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.1.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-arm",
           "size": 102498456,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-6.1.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-6.1.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-arm64",
           "size": 118227265,
-          "download_count": 48
+          "download_count": 50
         },
         {
           "name": "ocis-6.1.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/ocis-6.1.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.1.0/third-party-licenses.tar.gz",
           "size": 873327,
-          "download_count": 14
+          "download_count": 16
         }
       ]
     },
@@ -3783,85 +3961,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 24
+          "download_count": 26
         },
         {
           "name": "ocis-6.0.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-darwin-amd64",
           "size": 108428528,
-          "download_count": 46
+          "download_count": 48
         },
         {
           "name": "ocis-6.0.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.0.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-darwin-arm64",
           "size": 106117170,
-          "download_count": 50
+          "download_count": 52
         },
         {
           "name": "ocis-6.0.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.0.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-386",
           "size": 101949592,
-          "download_count": 44
+          "download_count": 46
         },
         {
           "name": "ocis-6.0.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-386.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-6.0.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-amd64",
           "size": 109692864,
-          "download_count": 220
+          "download_count": 222
         },
         {
           "name": "ocis-6.0.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-6.0.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-arm",
           "size": 101777560,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-6.0.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-6.0.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-arm64",
           "size": 117375297,
-          "download_count": 66
+          "download_count": 68
         },
         {
           "name": "ocis-6.0.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/ocis-6.0.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v6.0.0/third-party-licenses.tar.gz",
           "size": 870576,
-          "download_count": 19
+          "download_count": 21
         }
       ]
     },
@@ -3875,85 +4053,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 31
+          "download_count": 33
         },
         {
           "name": "ocis-5.0.5-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-darwin-amd64",
           "size": 101772896,
-          "download_count": 59
+          "download_count": 61
         },
         {
           "name": "ocis-5.0.5-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 27
+          "download_count": 29
         },
         {
           "name": "ocis-5.0.5-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-darwin-arm64",
           "size": 99479378,
-          "download_count": 52
+          "download_count": 54
         },
         {
           "name": "ocis-5.0.5-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 34
+          "download_count": 36
         },
         {
           "name": "ocis-5.0.5-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-386",
           "size": 93790360,
-          "download_count": 39
+          "download_count": 41
         },
         {
           "name": "ocis-5.0.5-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-386.sha256",
           "size": 87,
-          "download_count": 31
+          "download_count": 33
         },
         {
           "name": "ocis-5.0.5-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-amd64",
           "size": 101441376,
-          "download_count": 406
+          "download_count": 408
         },
         {
           "name": "ocis-5.0.5-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-amd64.sha256",
           "size": 89,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-5.0.5-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-arm",
           "size": 93716632,
-          "download_count": 23
+          "download_count": 25
         },
         {
           "name": "ocis-5.0.5-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-arm.sha256",
           "size": 87,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.5-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-arm64",
           "size": 108790081,
-          "download_count": 78
+          "download_count": 80
         },
         {
           "name": "ocis-5.0.5-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/ocis-5.0.5-linux-arm64.sha256",
           "size": 89,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.5/third-party-licenses.tar.gz",
           "size": 850320,
-          "download_count": 18
+          "download_count": 20
         }
       ]
     },
@@ -3967,85 +4145,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.4-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-darwin-amd64",
           "size": 101772896,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.4-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.4-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-darwin-arm64",
           "size": 99479378,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.4-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.4-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-386",
           "size": 93790360,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.4-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.4-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-amd64",
           "size": 101441376,
-          "download_count": 100
+          "download_count": 102
         },
         {
           "name": "ocis-5.0.4-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-amd64.sha256",
           "size": 89,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-5.0.4-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-arm",
           "size": 93716632,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.4-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-arm.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.4-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-arm64",
           "size": 108790081,
-          "download_count": 25
+          "download_count": 27
         },
         {
           "name": "ocis-5.0.4-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/ocis-5.0.4-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.4/third-party-licenses.tar.gz",
           "size": 851561,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -4059,85 +4237,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.3-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-darwin-amd64",
           "size": 101764624,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-5.0.3-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.3-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-darwin-arm64",
           "size": 99462786,
-          "download_count": 23
+          "download_count": 25
         },
         {
           "name": "ocis-5.0.3-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.3-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-386",
           "size": 93782168,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-5.0.3-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-386.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.3-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-amd64",
           "size": 101433184,
-          "download_count": 94
+          "download_count": 96
         },
         {
           "name": "ocis-5.0.3-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-amd64.sha256",
           "size": 89,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.3-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-arm",
           "size": 93716632,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.3-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-arm.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.3-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-arm64",
           "size": 108790081,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-5.0.3-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/ocis-5.0.3-linux-arm64.sha256",
           "size": 89,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.3/third-party-licenses.tar.gz",
           "size": 851351,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -4151,85 +4329,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.2-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-darwin-amd64",
           "size": 101756384,
-          "download_count": 36
+          "download_count": 38
         },
         {
           "name": "ocis-5.0.2-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.2-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-darwin-arm64",
           "size": 99462722,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-5.0.2-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.2-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-386",
           "size": 93769880,
-          "download_count": 14
+          "download_count": 16
         },
         {
           "name": "ocis-5.0.2-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.2-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-amd64",
           "size": 101420928,
-          "download_count": 58
+          "download_count": 60
         },
         {
           "name": "ocis-5.0.2-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-amd64.sha256",
           "size": 89,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-5.0.2-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-arm",
           "size": 93716632,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-5.0.2-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-arm.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.2-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-arm64",
           "size": 108790081,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-5.0.2-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/ocis-5.0.2-linux-arm64.sha256",
           "size": 89,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.2/third-party-licenses.tar.gz",
           "size": 833689,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -4243,85 +4421,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 134
+          "download_count": 136
         },
         {
           "name": "ocis-5.0.1-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-darwin-amd64",
           "size": 101756384,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.1-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.1-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-darwin-arm64",
           "size": 99462722,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-5.0.1-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-5.0.1-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-386",
           "size": 93769880,
-          "download_count": 24
+          "download_count": 26
         },
         {
           "name": "ocis-5.0.1-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-386.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.1-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-amd64",
           "size": 101420928,
-          "download_count": 183
+          "download_count": 185
         },
         {
           "name": "ocis-5.0.1-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-amd64.sha256",
           "size": 89,
-          "download_count": 22
+          "download_count": 24
         },
         {
           "name": "ocis-5.0.1-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-arm",
           "size": 93716632,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.1-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-arm.sha256",
           "size": 87,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.1-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-arm64",
           "size": 108790081,
-          "download_count": 38
+          "download_count": 40
         },
         {
           "name": "ocis-5.0.1-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/ocis-5.0.1-linux-arm64.sha256",
           "size": 89,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.1/third-party-licenses.tar.gz",
           "size": 833715,
-          "download_count": 17
+          "download_count": 19
         }
       ]
     },
@@ -4335,85 +4513,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-4.0.7-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-darwin-amd64",
           "size": 97997040,
-          "download_count": 34
+          "download_count": 36
         },
         {
           "name": "ocis-4.0.7-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-4.0.7-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-darwin-arm64",
           "size": 95896722,
-          "download_count": 35
+          "download_count": 37
         },
         {
           "name": "ocis-4.0.7-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-4.0.7-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-386",
           "size": 90677400,
-          "download_count": 32
+          "download_count": 34
         },
         {
           "name": "ocis-4.0.7-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-4.0.7-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-amd64",
           "size": 97971496,
-          "download_count": 53
+          "download_count": 55
         },
         {
           "name": "ocis-4.0.7-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-amd64.sha256",
           "size": 89,
-          "download_count": 21
+          "download_count": 23
         },
         {
           "name": "ocis-4.0.7-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-arm",
           "size": 90636440,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-4.0.7-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-arm.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-4.0.7-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-arm64",
           "size": 104792385,
-          "download_count": 35
+          "download_count": 37
         },
         {
           "name": "ocis-4.0.7-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/ocis-4.0.7-linux-arm64.sha256",
           "size": 89,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.7/third-party-licenses.tar.gz",
           "size": 886339,
-          "download_count": 16
+          "download_count": 18
         }
       ]
     },
@@ -4427,85 +4605,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 35
+          "download_count": 37
         },
         {
           "name": "ocis-5.0.0-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-darwin-amd64",
           "size": 101697600,
-          "download_count": 31
+          "download_count": 33
         },
         {
           "name": "ocis-5.0.0-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.0-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-darwin-arm64",
           "size": 99378738,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-5.0.0-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.0-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-386",
           "size": 93720728,
-          "download_count": 27
+          "download_count": 29
         },
         {
           "name": "ocis-5.0.0-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-386.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-5.0.0-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-amd64",
           "size": 101367488,
-          "download_count": 163
+          "download_count": 165
         },
         {
           "name": "ocis-5.0.0-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-amd64.sha256",
           "size": 89,
-          "download_count": 26
+          "download_count": 28
         },
         {
           "name": "ocis-5.0.0-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-arm",
           "size": 93651096,
-          "download_count": 16
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.0-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-arm.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 18
         },
         {
           "name": "ocis-5.0.0-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-arm64",
           "size": 108790081,
-          "download_count": 49
+          "download_count": 51
         },
         {
           "name": "ocis-5.0.0-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/ocis-5.0.0-linux-arm64.sha256",
           "size": 89,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v5.0.0/third-party-licenses.tar.gz",
           "size": 831036,
-          "download_count": 18
+          "download_count": 20
         }
       ]
     },
@@ -4519,85 +4697,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 27
+          "download_count": 29
         },
         {
           "name": "ocis-4.0.6-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-darwin-amd64",
           "size": 106064368,
-          "download_count": 64
+          "download_count": 66
         },
         {
           "name": "ocis-4.0.6-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 19
+          "download_count": 21
         },
         {
           "name": "ocis-4.0.6-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-darwin-arm64",
           "size": 103436914,
-          "download_count": 68
+          "download_count": 70
         },
         {
           "name": "ocis-4.0.6-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-4.0.6-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-386",
           "size": 89563136,
-          "download_count": 62
+          "download_count": 64
         },
         {
           "name": "ocis-4.0.6-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-386.sha256",
           "size": 87,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-4.0.6-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-amd64",
           "size": 97112584,
-          "download_count": 139
+          "download_count": 141
         },
         {
           "name": "ocis-4.0.6-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-amd64.sha256",
           "size": 89,
-          "download_count": 33
+          "download_count": 35
         },
         {
           "name": "ocis-4.0.6-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-arm",
           "size": 89522176,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-4.0.6-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-arm.sha256",
           "size": 87,
-          "download_count": 18
+          "download_count": 20
         },
         {
           "name": "ocis-4.0.6-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-arm64",
           "size": 103415808,
-          "download_count": 69
+          "download_count": 71
         },
         {
           "name": "ocis-4.0.6-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/ocis-4.0.6-linux-arm64.sha256",
           "size": 89,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.6/third-party-licenses.tar.gz",
           "size": 880952,
-          "download_count": 19
+          "download_count": 21
         }
       ]
     },
@@ -4611,177 +4789,85 @@
           "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
           "size": 77879,
-          "download_count": 28
+          "download_count": 30
         },
         {
           "name": "ocis-4.0.5-darwin-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-darwin-amd64",
           "size": 106050736,
-          "download_count": 43
+          "download_count": 45
         },
         {
           "name": "ocis-4.0.5-darwin-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-darwin-amd64.sha256",
           "size": 90,
-          "download_count": 23
+          "download_count": 25
         },
         {
           "name": "ocis-4.0.5-darwin-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-darwin-arm64",
           "size": 103435586,
-          "download_count": 41
+          "download_count": 43
         },
         {
           "name": "ocis-4.0.5-darwin-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-darwin-arm64.sha256",
           "size": 90,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-4.0.5-linux-386",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-386",
           "size": 89554944,
-          "download_count": 35
+          "download_count": 37
         },
         {
           "name": "ocis-4.0.5-linux-386.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-386.sha256",
           "size": 87,
-          "download_count": 15
+          "download_count": 17
         },
         {
           "name": "ocis-4.0.5-linux-amd64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-amd64",
           "size": 96932664,
-          "download_count": 95
+          "download_count": 97
         },
         {
           "name": "ocis-4.0.5-linux-amd64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-amd64.sha256",
           "size": 89,
-          "download_count": 33
+          "download_count": 35
         },
         {
           "name": "ocis-4.0.5-linux-arm",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-arm",
           "size": 89522176,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "ocis-4.0.5-linux-arm.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-arm.sha256",
           "size": 87,
-          "download_count": 17
+          "download_count": 19
         },
         {
           "name": "ocis-4.0.5-linux-arm64",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-arm64",
           "size": 103415808,
-          "download_count": 49
+          "download_count": 51
         },
         {
           "name": "ocis-4.0.5-linux-arm64.sha256",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/ocis-4.0.5-linux-arm64.sha256",
           "size": 89,
-          "download_count": 20
+          "download_count": 22
         },
         {
           "name": "third-party-licenses.tar.gz",
           "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.5/third-party-licenses.tar.gz",
           "size": 875944,
-          "download_count": 17
-        }
-      ]
-    },
-    {
-      "tag_name": "v4.0.4",
-      "name": "4.0.4",
-      "published_at": "2023-12-07T15:32:47Z",
-      "html_url": "https://github.com/owncloud/ocis/releases/tag/v4.0.4",
-      "assets": [
-        {
-          "name": "End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/End-User-License-Agreement-for-ownCloud-Infinite-Scale.pdf",
-          "size": 77879,
-          "download_count": 17
-        },
-        {
-          "name": "ocis-4.0.4-darwin-amd64",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-darwin-amd64",
-          "size": 105961728,
-          "download_count": 18
-        },
-        {
-          "name": "ocis-4.0.4-darwin-amd64.sha256",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-darwin-amd64.sha256",
-          "size": 90,
-          "download_count": 17
-        },
-        {
-          "name": "ocis-4.0.4-darwin-arm64",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-darwin-arm64",
-          "size": 103345858,
-          "download_count": 18
-        },
-        {
-          "name": "ocis-4.0.4-darwin-arm64.sha256",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-darwin-arm64.sha256",
-          "size": 90,
-          "download_count": 17
-        },
-        {
-          "name": "ocis-4.0.4-linux-386",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-386",
-          "size": 89473024,
-          "download_count": 15
-        },
-        {
-          "name": "ocis-4.0.4-linux-386.sha256",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-386.sha256",
-          "size": 87,
-          "download_count": 15
-        },
-        {
-          "name": "ocis-4.0.4-linux-amd64",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-amd64",
-          "size": 96850424,
-          "download_count": 44
-        },
-        {
-          "name": "ocis-4.0.4-linux-amd64.sha256",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-amd64.sha256",
-          "size": 89,
-          "download_count": 22
-        },
-        {
-          "name": "ocis-4.0.4-linux-arm",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-arm",
-          "size": 89522176,
-          "download_count": 18
-        },
-        {
-          "name": "ocis-4.0.4-linux-arm.sha256",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-arm.sha256",
-          "size": 87,
-          "download_count": 16
-        },
-        {
-          "name": "ocis-4.0.4-linux-arm64",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-arm64",
-          "size": 103350272,
-          "download_count": 18
-        },
-        {
-          "name": "ocis-4.0.4-linux-arm64.sha256",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/ocis-4.0.4-linux-arm64.sha256",
-          "size": 89,
-          "download_count": 17
-        },
-        {
-          "name": "third-party-licenses.tar.gz",
-          "browser_download_url": "https://github.com/owncloud/ocis/releases/download/v4.0.4/third-party-licenses.tar.gz",
-          "size": 875893,
-          "download_count": 18
+          "download_count": 19
         }
       ]
     }
@@ -4797,55 +4883,55 @@
           "name": "ownCloud-7.2.0.20063-arm64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-arm64.pkg",
           "size": 46581816,
-          "download_count": 1796
+          "download_count": 1998
         },
         {
           "name": "ownCloud-7.2.0.20063-arm64.pkg.tbz",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-arm64.pkg.tbz",
           "size": 46712791,
-          "download_count": 18
+          "download_count": 19
         },
         {
           "name": "ownCloud-7.2.0.20063-arm64.pkg.tbz.eddsa.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-arm64.pkg.tbz.eddsa.sig",
           "size": 89,
-          "download_count": 13
+          "download_count": 14
         },
         {
           "name": "ownCloud-7.2.0.20063-arm64.pkg.tbz.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-arm64.pkg.tbz.sig",
           "size": 65,
-          "download_count": 17
+          "download_count": 18
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage",
           "size": 76351992,
-          "download_count": 183
+          "download_count": 223
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage.sha256",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage.sha256",
           "size": 65,
-          "download_count": 7
+          "download_count": 9
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage.sha256.txt",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage.sha256.txt",
           "size": 65,
-          "download_count": 28
+          "download_count": 29
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.AppImage.zsync",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.AppImage.zsync",
           "size": 261217,
-          "download_count": 19
+          "download_count": 20
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.pkg",
           "size": 50420327,
-          "download_count": 1632
+          "download_count": 1813
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.pkg.tbz",
@@ -4857,37 +4943,37 @@
           "name": "ownCloud-7.2.0.20063-x86_64.pkg.tbz.eddsa.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.pkg.tbz.eddsa.sig",
           "size": 89,
-          "download_count": 13
+          "download_count": 14
         },
         {
           "name": "ownCloud-7.2.0.20063-x86_64.pkg.tbz.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.pkg.tbz.sig",
           "size": 65,
-          "download_count": 14
+          "download_count": 15
         },
         {
           "name": "ownCloud-7.2.0.20063.tar.xz",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063.tar.xz",
           "size": 2243440,
-          "download_count": 10
+          "download_count": 12
         },
         {
           "name": "ownCloud-7.2.0.20063.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063.x64.GPO.msi",
           "size": 39063552,
-          "download_count": 161
+          "download_count": 175
         },
         {
           "name": "ownCloud-7.2.0.20063.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063.x64.msi",
           "size": 39469056,
-          "download_count": 1772
+          "download_count": 1994
         },
         {
           "name": "owncloud-client_7.2.0.20063_amd64.deb",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.2.0/owncloud-client_7.2.0.20063_amd64.deb",
           "size": 54890908,
-          "download_count": 82
+          "download_count": 84
         },
         {
           "name": "owncloud-client_7.2.0.20063_x86_64.rpm",
@@ -4913,19 +4999,19 @@
           "name": "ownCloud-7.1.1.19543-arm64.pkg.tbz",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-arm64.pkg.tbz",
           "size": 46641571,
-          "download_count": 244
+          "download_count": 250
         },
         {
           "name": "ownCloud-7.1.1.19543-arm64.pkg.tbz.eddsa.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-arm64.pkg.tbz.eddsa.sig",
           "size": 89,
-          "download_count": 234
+          "download_count": 240
         },
         {
           "name": "ownCloud-7.1.1.19543-arm64.pkg.tbz.sig",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543-arm64.pkg.tbz.sig",
           "size": 65,
-          "download_count": 232
+          "download_count": 238
         },
         {
           "name": "ownCloud-7.1.1.19543-x86_64.AppImage",
@@ -4979,13 +5065,13 @@
           "name": "ownCloud-7.1.1.19543.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543.x64.GPO.msi",
           "size": 39018496,
-          "download_count": 328
+          "download_count": 334
         },
         {
           "name": "ownCloud-7.1.1.19543.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.1/ownCloud-7.1.1.19543.x64.msi",
           "size": 39407616,
-          "download_count": 626
+          "download_count": 627
         },
         {
           "name": "owncloud-client_7.1.1.19543_amd64.deb",
@@ -5089,7 +5175,7 @@
           "name": "ownCloud-7.1.0.19041.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v7.1.0/ownCloud-7.1.0.19041.x64.msi",
           "size": 39407616,
-          "download_count": 254
+          "download_count": 258
         },
         {
           "name": "owncloud-client_7.1.0.19041_amd64.deb",
@@ -5115,7 +5201,7 @@
           "name": "ownCloud-6.0.3.18040-arm64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040-arm64.pkg",
           "size": 47122637,
-          "download_count": 615
+          "download_count": 652
         },
         {
           "name": "ownCloud-6.0.3.18040-arm64.pkg.tbz",
@@ -5139,7 +5225,7 @@
           "name": "ownCloud-6.0.3.18040-x86_64.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040-x86_64.AppImage",
           "size": 76892664,
-          "download_count": 339
+          "download_count": 362
         },
         {
           "name": "ownCloud-6.0.3.18040-x86_64.AppImage.sha256",
@@ -5157,7 +5243,7 @@
           "name": "ownCloud-6.0.3.18040-x86_64.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040-x86_64.pkg",
           "size": 50979283,
-          "download_count": 251
+          "download_count": 263
         },
         {
           "name": "ownCloud-6.0.3.18040-x86_64.pkg.tbz",
@@ -5187,25 +5273,25 @@
           "name": "ownCloud-6.0.3.18040.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040.x64.GPO.msi",
           "size": 39739392,
-          "download_count": 30
+          "download_count": 31
         },
         {
           "name": "ownCloud-6.0.3.18040.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/ownCloud-6.0.3.18040.x64.msi",
           "size": 40128512,
-          "download_count": 1756
+          "download_count": 1856
         },
         {
           "name": "owncloud-client_6.0.3.18040_amd64.deb",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/owncloud-client_6.0.3.18040_amd64.deb",
           "size": 55295248,
-          "download_count": 239
+          "download_count": 247
         },
         {
           "name": "owncloud-client_6.0.3.18040_x86_64.rpm",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v6.0.3/owncloud-client_6.0.3.18040_x86_64.rpm",
           "size": 83820960,
-          "download_count": 111
+          "download_count": 112
         }
       ]
     },
@@ -6193,7 +6279,7 @@
           "name": "ownCloud-4.2.0.11670-x86_64.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v4.2.0/ownCloud-4.2.0.11670-x86_64.AppImage",
           "size": 59700416,
-          "download_count": 19
+          "download_count": 20
         },
         {
           "name": "ownCloud-4.2.0.11670-x86_64.AppImage.zsync",
@@ -6747,7 +6833,7 @@
           "name": "ownCloud-2.11.1.8438.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8438.AppImage",
           "size": 53687488,
-          "download_count": 6
+          "download_count": 7
         },
         {
           "name": "ownCloud-2.11.1.8438.AppImage.zsync",
@@ -6789,31 +6875,31 @@
           "name": "ownCloud-2.11.1.8438.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8438.x64.GPO.msi",
           "size": 20529152,
-          "download_count": 9
+          "download_count": 10
         },
         {
           "name": "ownCloud-2.11.1.8438.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8438.x64.msi",
           "size": 20922368,
-          "download_count": 40
+          "download_count": 41
         },
         {
           "name": "ownCloud-2.11.1.8438.x86.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8438.x86.GPO.msi",
           "size": 19312640,
-          "download_count": 7
+          "download_count": 9
         },
         {
           "name": "ownCloud-2.11.1.8438.x86.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8438.x86.msi",
           "size": 19705856,
-          "download_count": 7
+          "download_count": 8
         },
         {
           "name": "ownCloud-2.11.1.8946.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8946.AppImage",
           "size": 53687488,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "ownCloud-2.11.1.8946.AppImage.zsync",
@@ -6825,7 +6911,7 @@
           "name": "ownCloud-2.11.1.8946.pkg",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.1/ownCloud-2.11.1.8946.pkg",
           "size": 34411581,
-          "download_count": 3
+          "download_count": 4
         },
         {
           "name": "ownCloud-2.11.1.8946.pkg.tbz",
@@ -6863,7 +6949,7 @@
           "name": "ownCloud-2.11.0.8354.AppImage",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.0/ownCloud-2.11.0.8354.AppImage",
           "size": 53683392,
-          "download_count": 7
+          "download_count": 8
         },
         {
           "name": "ownCloud-2.11.0.8354.AppImage.zsync",
@@ -6905,25 +6991,25 @@
           "name": "ownCloud-2.11.0.8354.x64.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.0/ownCloud-2.11.0.8354.x64.GPO.msi",
           "size": 20533248,
-          "download_count": 10
+          "download_count": 11
         },
         {
           "name": "ownCloud-2.11.0.8354.x64.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.0/ownCloud-2.11.0.8354.x64.msi",
           "size": 20926464,
-          "download_count": 15
+          "download_count": 16
         },
         {
           "name": "ownCloud-2.11.0.8354.x86.GPO.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.0/ownCloud-2.11.0.8354.x86.GPO.msi",
           "size": 19312640,
-          "download_count": 8
+          "download_count": 9
         },
         {
           "name": "ownCloud-2.11.0.8354.x86.msi",
           "browser_download_url": "https://github.com/owncloud/client/releases/download/v2.11.0/ownCloud-2.11.0.8354.x86.msi",
           "size": 19705856,
-          "download_count": 8
+          "download_count": 9
         }
       ]
     },
@@ -7439,7 +7525,7 @@
           "name": "owncloud_5.0.0-originalRelease.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v5.0.0/owncloud_5.0.0-originalRelease.apk",
           "size": 11453223,
-          "download_count": 173
+          "download_count": 184
         }
       ]
     },
@@ -7453,7 +7539,7 @@
           "name": "owncloud_4.8.4-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.4/owncloud_4.8.4-original-release.apk",
           "size": 14447953,
-          "download_count": 1251
+          "download_count": 1257
         }
       ]
     },
@@ -7467,7 +7553,7 @@
           "name": "owncloud_4.8.3-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.8.3/owncloud_4.8.3-original-release.apk",
           "size": 14447613,
-          "download_count": 313
+          "download_count": 315
         }
       ]
     },
@@ -7705,7 +7791,7 @@
           "name": "owncloud_4.2.0-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.2.0/owncloud_4.2.0-original-release.apk",
           "size": 14002612,
-          "download_count": 120
+          "download_count": 121
         }
       ]
     },
@@ -7719,7 +7805,7 @@
           "name": "owncloud_4.1.1-original-release.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.1.1/owncloud_4.1.1-original-release.apk",
           "size": 14105451,
-          "download_count": 361
+          "download_count": 362
         }
       ]
     },
@@ -7753,7 +7839,7 @@
           "name": "owncloud_4.1.0-beta.1-original-release_device_protection.apk",
           "browser_download_url": "https://github.com/owncloud/android/releases/download/v4.1.0-beta.1/owncloud_4.1.0-beta.1-original-release_device_protection.apk",
           "size": 14073048,
-          "download_count": 52
+          "download_count": 53
         }
       ]
     },
@@ -8420,19 +8506,19 @@
           "name": "owncloud-11.1.0.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-11.1.0.tar.bz2",
           "size": 54607361,
-          "download_count": 672
+          "download_count": 684
         },
         {
           "name": "owncloud-11.1.0.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-11.1.0.zip",
           "size": 69070361,
-          "download_count": 515
+          "download_count": 522
         },
         {
           "name": "owncloud-complete-20261103-qa.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103-qa.tar.bz2",
           "size": 113412698,
-          "download_count": 1183
+          "download_count": 1185
         },
         {
           "name": "owncloud-complete-20261103-qa.zip",
@@ -8444,13 +8530,13 @@
           "name": "owncloud-complete-20261103.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103.tar.bz2",
           "size": 102479317,
-          "download_count": 856
+          "download_count": 863
         },
         {
           "name": "owncloud-complete-20261103.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.1.0/owncloud-complete-20261103.zip",
           "size": 137340771,
-          "download_count": 352
+          "download_count": 353
         }
       ]
     },
@@ -8476,7 +8562,7 @@
           "name": "owncloud-11.0.1.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.1/owncloud-11.0.1.tar.bz2",
           "size": 54182875,
-          "download_count": 722
+          "download_count": 729
         },
         {
           "name": "owncloud-11.0.1.zip",
@@ -8500,7 +8586,7 @@
           "name": "owncloud-complete-20260925.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.1/owncloud-complete-20260925.tar.bz2",
           "size": 101882767,
-          "download_count": 1086
+          "download_count": 1087
         },
         {
           "name": "owncloud-complete-20260925.zip",
@@ -8532,13 +8618,13 @@
           "name": "owncloud-11.0.0.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.0/owncloud-11.0.0.tar.bz2",
           "size": 55248500,
-          "download_count": 854
+          "download_count": 857
         },
         {
           "name": "owncloud-11.0.0.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.0/owncloud-11.0.0.zip",
           "size": 69972670,
-          "download_count": 812
+          "download_count": 813
         },
         {
           "name": "owncloud-complete-20260730-qa.tar.bz2",
@@ -8556,7 +8642,7 @@
           "name": "owncloud-complete-20260730.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v11.0.0/owncloud-complete-20260730.tar.bz2",
           "size": 136526364,
-          "download_count": 559
+          "download_count": 561
         },
         {
           "name": "owncloud-complete-20260730.zip",
@@ -8576,49 +8662,49 @@
           "name": "owncloud-10.16.8-qa.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-10.16.8-qa.tar.bz2",
           "size": 68909244,
-          "download_count": 88
+          "download_count": 97
         },
         {
           "name": "owncloud-10.16.8-qa.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-10.16.8-qa.zip",
           "size": 86881458,
-          "download_count": 71
+          "download_count": 78
         },
         {
           "name": "owncloud-10.16.8.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-10.16.8.tar.bz2",
           "size": 57806321,
-          "download_count": 386
+          "download_count": 396
         },
         {
           "name": "owncloud-10.16.8.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-10.16.8.zip",
           "size": 72347233,
-          "download_count": 122
+          "download_count": 128
         },
         {
           "name": "owncloud-complete-20261120-qa.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120-qa.tar.bz2",
           "size": 84584537,
-          "download_count": 596
+          "download_count": 601
         },
         {
           "name": "owncloud-complete-20261120-qa.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120-qa.zip",
           "size": 116482076,
-          "download_count": 63
+          "download_count": 68
         },
         {
           "name": "owncloud-complete-20261120.tar.bz2",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120.tar.bz2",
           "size": 73745930,
-          "download_count": 420
+          "download_count": 436
         },
         {
           "name": "owncloud-complete-20261120.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.8/owncloud-complete-20261120.zip",
           "size": 101947860,
-          "download_count": 170
+          "download_count": 182
         }
       ]
     },
@@ -8650,7 +8736,7 @@
           "name": "owncloud-10.16.7.zip",
           "browser_download_url": "https://github.com/owncloud/core/releases/download/v10.16.7/owncloud-10.16.7.zip",
           "size": 72343067,
-          "download_count": 124
+          "download_count": 125
         },
         {
           "name": "owncloud-complete-20261103-qa.tar.bz2",
@@ -9111,28 +9197,28 @@
   ],
   "apps": {
     "photos_timeline": {
-      "1.2.0": 99
+      "1.2.0": 101
     },
     "twofactor_totp": {
-      "0.9.0": 465
+      "0.9.0": 471
     },
     "asyntai": {
-      "1.0.0": 99
+      "1.0.0": 100
     },
     "contacts": {
-      "1.5.5": 1377,
-      "1.6.0": 1028
+      "1.5.5": 1380,
+      "1.6.0": 1034
     },
     "calendar": {
       "2.0.0": 767,
       "2.0.1": 1004,
-      "2.0.2": 1372,
+      "2.0.2": 1387,
       "2.1.0": 504,
       "2.1.1": 607,
-      "2.1.2": 805
+      "2.1.2": 817
     },
     "market": {
-      "0.9.1": 9038
+      "0.9.1": 9050
     },
     "phonetrack": {
       "0.2.8": 29
@@ -9172,7 +9258,7 @@
       "1.1.3": 29
     },
     "wallpaper": {
-      "0.2.2": 689
+      "0.2.2": 690
     },
     "twofactor_privacyidea": {
       "2.2.0": 7,
@@ -9186,8 +9272,8 @@
       "2.6": 6,
       "2.7": 6,
       "3.1.1": 6,
-      "3.2.0": 109,
-      "3.3.0": 72
+      "3.2.0": 110,
+      "3.3.0": 74
     },
     "twofactor_backup_codes": {
       "0.0.4": 7,
@@ -9198,7 +9284,7 @@
       "0.9.3": 7,
       "0.9.5": 6,
       "0.9.6": 8,
-      "0.9.7": 1124
+      "0.9.7": 1126
     },
     "syncblue": {
       "1.2.1": 8,
@@ -9255,14 +9341,14 @@
       "2.0.4": 7,
       "2.0.5": 7,
       "2.0.6": 6,
-      "2.0.7": 450
+      "2.0.7": 453
     },
     "nextbackup": {
       "21.1.0": 7,
       "21.1.1": 114
     },
     "metadata": {
-      "0.10.0": 613
+      "0.10.0": 615
     },
     "groupalert": {
       "1.0.6": 6,
@@ -9272,7 +9358,7 @@
     "files_textviewer": {
       "1.0.1": 6,
       "1.0.2": 5,
-      "1.0.3": 505
+      "1.0.3": 506
     },
     "files_3dviewer": {
       "0.0.1": 171
@@ -9287,7 +9373,7 @@
       "1.2.3": 6,
       "1.2.4": 10,
       "1.3.6": 8,
-      "1.3.7": 602
+      "1.3.7": 604
     },
     "e2eeshare": {
       "1.0.0": 5,
@@ -9338,7 +9424,7 @@
       "3.0.0": 5,
       "3.0.1": 5,
       "3.0.2": 243,
-      "3.0.3": 3
+      "3.0.3": 4
     },
     "cms_pico": {
       "0.9.7": 6,
@@ -9365,7 +9451,7 @@
       "0.18.8": 4,
       "0.18.9": 5,
       "0.19.0": 4,
-      "0.19.1": 147
+      "0.19.1": 149
     },
     "bplog": {
       "0.1.0": 7,
@@ -9377,7 +9463,7 @@
       "0.10.3": 7,
       "0.10.4": 6,
       "0.10.5": 7,
-      "0.10.6": 235
+      "0.10.6": 236
     },
     "afterlogic": {
       "1.1.2": 6,
@@ -9419,7 +9505,7 @@
       "4.2.0": 11,
       "4.2.1": 9,
       "4.2.2": 10,
-      "4.2.3": 1264
+      "4.2.3": 1274
     },
     "onlyoffice": {
       "1.1.3": 9,
@@ -9429,7 +9515,7 @@
       "1.2.0": 7,
       "1.3.0": 8,
       "1.4.0": 8,
-      "10.0.0": 2628,
+      "10.0.0": 2642,
       "2.0.1": 7,
       "2.0.3": 7,
       "2.1.1": 7,
@@ -9545,7 +9631,7 @@
       "2.5.2": 21,
       "2.6.0": 518,
       "2.6.1": 1058,
-      "2.6.2": 557
+      "2.6.2": 561
     },
     "example-app": {
       "1.0.0": 4,
@@ -9562,7 +9648,7 @@
       "0.1.0": 15
     },
     "version-changelog": {
-      "0.1.0": 39
+      "0.1.0": 41
     },
     "photo-addon": {
       "0.1.0": 9,
@@ -9571,16 +9657,16 @@
       "0.3.1": 114
     },
     "importer": {
-      "0.1.0": 10,
-      "0.2.0": 10,
-      "0.3.0": 10,
-      "0.3.1": 10,
-      "0.3.2": 10,
-      "0.4.0": 10,
-      "0.4.1": 35
+      "0.1.0": 11,
+      "0.2.0": 11,
+      "0.3.0": 11,
+      "0.3.1": 11,
+      "0.3.2": 11,
+      "0.4.0": 11,
+      "0.4.1": 36
     },
     "group-management": {
-      "0.1.0": 88
+      "0.1.0": 90
     },
     "file-comments": {
       "0.1.0": 52
@@ -9612,14 +9698,14 @@
       "0.1.0": 9,
       "0.2.0": 9,
       "0.3.0": 8,
-      "0.3.1": 100
+      "0.3.1": 102
     },
     "web-app-skeleton": {
-      "0.1.0": 2293,
-      "0.2.0": 2304
+      "0.1.0": 2332,
+      "0.2.0": 2343
     },
     "web-app-dicom-viewer": {
-      "1.0.0": 31
+      "1.0.0": 33
     },
     "unzip": {
       "0.1.0": 5,
@@ -9630,7 +9716,7 @@
       "0.4.2": 5,
       "0.4.3": 5,
       "0.5.0": 4,
-      "0.5.1": 125
+      "0.5.1": 127
     },
     "progress-bars": {
       "0.1.0": 5,
@@ -9652,7 +9738,7 @@
     "mdpresentation-viewer": {
       "1.0.0": 9,
       "2.0.0": 62,
-      "3.1.1": 19
+      "3.1.1": 20
     },
     "json-viewer": {
       "0.1.0": 6,
@@ -9662,7 +9748,7 @@
       "0.3.2": 5,
       "0.3.3": 6,
       "0.4.0": 5,
-      "0.4.1": 66
+      "0.4.1": 67
     },
     "external-sites": {
       "0.1.0": 5,
@@ -9675,7 +9761,7 @@
       "0.4.1": 35
     },
     "excalidraw": {
-      "0.1.0": 156
+      "0.1.0": 157
     },
     "draw-io": {
       "0.1.0": 6,
@@ -9685,13 +9771,13 @@
       "0.3.2": 5,
       "0.3.3": 5,
       "0.4.0": 5,
-      "0.4.1": 75
+      "0.4.1": 84
     },
     "ai-doc-summary": {
       "0.1.0": 24
     },
     "3dviewer": {
-      "0.1.0": 116
+      "0.1.0": 118
     },
     "example-extension": {
       "0.1.0": 4
@@ -9701,7 +9787,7 @@
     "android": {
       "url": "https://play.google.com/store/apps/details?id=com.owncloud.android&hl=en&gl=us",
       "rating": 4.5,
-      "ratingCount": 14707,
+      "ratingCount": 14709,
       "installs": "500,000+"
     },
     "ios": {

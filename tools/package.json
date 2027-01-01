@@ -14,9 +14,9 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "fast-xml-parser": "^5.12.1",
+    "fast-xml-parser": "^5.12.2",
     "google-play-scraper": "^10.1.4",
-    "image-size": "^2.3.0",
+    "image-size": "^2.4.0",
     "semver": "^7.8.6",
     "tar": "^7.5.24",
     "yaml": "^2.9.1"

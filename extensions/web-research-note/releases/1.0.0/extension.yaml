@@ -1,0 +1,36 @@
+id: com.github.automatio-co.web-research-note
+name: Web Research Note
+subtitle: Looks a question up on the web and saves the answer with its sources as a note in your folder.
+description: |
+  Adds "Research note from the web" to the New menu of a folder. You write a
+  question, an AI agent looks it up on public web pages, and the answer is saved
+  in that folder as a Markdown file with links to the pages it used. A question
+  takes one to five minutes. You can close the window and collect the note later.
+  No file is overwritten.
+
+  Needs an account at automatio.ai: each person enters an API key of their own,
+  which stays in that browser, and each note spends credits of that account. A
+  new account has free credits. Only the question is sent to automatio.ai, no
+  file and no name.
+
+  The administrator has to allow https://automatio.ai under connect-src in
+  csp.yaml, see the README on GitHub.
+license: MIT
+version: 1.0.0
+minOCIS: 8.0.1
+authors:
+  - name: Automatio
+    url: https://automatio.ai
+tags:
+  - research
+  - ai
+  - markdown
+  - notes
+resources:
+  - label: GitHub
+    icon: github
+    url: https://github.com/automatio-co/ocis-web-research-note
+screenshotCaptions:
+  - The dialog in a folder while the agent reads
+  - The saved note in the editor of ownCloud
+  - The entry in the New menu
